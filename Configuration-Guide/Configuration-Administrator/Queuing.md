@@ -6,8 +6,8 @@ Configure the queuing infrastructure for use with processing `Method Signatures`
 
 | Module | Description |
 | - | - |
-| [Calendars](/Configuration-Guide/Configuration-Administrator/Queuing/Calendars) |  |
-| [Schedules](/Configuration-Guide/Configuration-Administrator/Queuing/Schedules) |  |
+| [Calendars](/quandis/Configuration-Guide/Configuration-Administrator/Queuing/Calendars) |  |
+| [Schedules](/quandis/Configuration-Guide/Configuration-Administrator/Queuing/Schedules) |  |
 
 # Home Page
 

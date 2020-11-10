@@ -43,7 +43,7 @@ Tasks can be routed among multiple work lists for review, approval (and of cours
 
 A common use case is to submit a task for review and approval. Implied in such a use case is the possibility of rejection, or requiring a submitted to re-work the task to provide amplifying information. Thus, a single form may appear to multiple work lists, for multiple people, as it transitions between statuses.
 
-[![Video.Task.StatusRouting.png](/.attachments/Video.Task.StatusRouting.png)](https://youtu.be/-ZNKeFcexlo)
+[![Video.Task.StatusRouting.png](/quandis/.attachments/Video.Task.StatusRouting.png)](https://youtu.be/-ZNKeFcexlo)
 
 Implementing this requirement in QBO is best done by:
 

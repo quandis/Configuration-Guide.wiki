@@ -10,13 +10,13 @@ This tutorial discusses setting up a new File Object Repository which can be fou
 
  Click on the "File Objects" link located to the left of the Configuration page.
 
-![File Objects Navigate.png](/.attachments/File%20Objects%20Navigate-c4c2eb12-a30a-40fe-9fdf-3c8f8601087d.png)
+![File Objects Navigate.png](/quandis/.attachments/File%20Objects%20Navigate-c4c2eb12-a30a-40fe-9fdf-3c8f8601087d.png)
 
 ##Add a File Object Repository
 
 Click on the + icon to add a new File Object Repository.  You can also click the name of an existing File Object to edit the properties.
 
-![File Objects Add.png](/.attachments/File%20Objects%20Add-2045b2fd-fa35-4576-82eb-5cf31f57cad0.png)
+![File Objects Add.png](/quandis/.attachments/File%20Objects%20Add-2045b2fd-fa35-4576-82eb-5cf31f57cad0.png)
 
 ##Enter the properties of the File Object Repository
 
@@ -31,4 +31,4 @@ Enter the File Object Repository properties
 - Specify if you would like to set credentials for this repository.  By selecting yes, you can enter a Username and Password which uses basic authentication.
 - Click the "Save" button to save your changes.
 
-![File Objects Properties.png](/.attachments/File%20Objects%20Properties-33b6faa8-005c-42aa-8249-468868a1110e.png)
+![File Objects Properties.png](/quandis/.attachments/File%20Objects%20Properties-33b6faa8-005c-42aa-8249-468868a1110e.png)

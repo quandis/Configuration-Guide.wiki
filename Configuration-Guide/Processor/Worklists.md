@@ -6,7 +6,7 @@ Worklists provide a dashboard view of all work to be completed.
 
 # Home Page
 
-The `Worklists` Home Page works in accordance with [Home Pages](/Configuration-Guide/Processor#home-pages).
+The `Worklists` Home Page works in accordance with [Home Pages](/quandis/Configuration-Guide/Processor#home-pages).
 
 ## Current
 
@@ -15,7 +15,7 @@ The `Current` panel renders aggregate values based on the filtered criteria and 
 1. Search using the name of a `Worklist`, `Person` or `Team`
 2. Clicking the `Start` link will start the `Worklist Member`
 
-![ProcessorWorklistHome.png](/.attachments/ProcessorWorklistHome-eca5186b-288d-43f4-a4e8-849df1d4df7f.png)
+![ProcessorWorklistHome.png](/quandis/.attachments/ProcessorWorklistHome-eca5186b-288d-43f4-a4e8-849df1d4df7f.png)
 
 |**Column**|**Description**|
 |-|-|
@@ -28,7 +28,7 @@ The `Current` panel renders aggregate values based on the filtered criteria and 
 
 ## Members
 
-`Members` operate in accordance with [Search Results](/Configuration-Guide/Processor#search-results).
+`Members` operate in accordance with [Search Results](/quandis/Configuration-Guide/Processor#search-results).
 
 |**Filter**|**Description**|
 |-|-|
@@ -45,7 +45,7 @@ Save to postpone or complete the `Task`.
 2. Complete the `Task` by entering an actual completion date
 3. Save the `Task` to postpone or complete the `Worklist Member`
 
-![ProcessorContactSummaryTaskSave.png](/.attachments/ProcessorContactSummaryTaskSave-68feada1-5da3-456a-ba7c-20338fd20fed.png)
+![ProcessorContactSummaryTaskSave.png](/quandis/.attachments/ProcessorContactSummaryTaskSave-68feada1-5da3-456a-ba7c-20338fd20fed.png)
 
 ### Escalate a Task
 
@@ -54,4 +54,4 @@ Status route the `Task` to another `Team` or `User` or `Pause` to postpone.
 1. Pause the `Task` to save changes without escalating
 2. Status route the `Task` to another `Worklist`
 
-![ProcessorContactSummaryTaskStatusRoute.png](/.attachments/ProcessorContactSummaryTaskStatusRoute-ea8a5f88-1a74-4372-b5db-14e0357abc84.png)
+![ProcessorContactSummaryTaskStatusRoute.png](/quandis/.attachments/ProcessorContactSummaryTaskStatusRoute-ea8a5f88-1a74-4372-b5db-14e0357abc84.png)

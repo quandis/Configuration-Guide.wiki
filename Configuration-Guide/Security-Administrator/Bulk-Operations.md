@@ -6,7 +6,7 @@ Bulk operations are available by default for the Security Administrator role.  T
 
 # Options Menu
 
-The Options menu work in accordance with the [Manager Options Menu](/Configuration-Guide/Manager/Bulk-Operations#Options-Menu).
+The Options menu work in accordance with the [Manager Options Menu](/quandis/Configuration-Guide/Manager/Bulk-Operations#Options-Menu).
 
 # Custom Options Menu
 
@@ -24,7 +24,7 @@ The Custom Options Menu allows for `Module` specific `Methods`.
 | Add Role | Add a `Role` to the selected user accounts.  |
 | Remove Role | Remove a `Role` from the selected user accounts. |
 
-![SecurityAdministratorUserAccountSearch.png](/.attachments/SecurityAdministratorUserAccountSearch-cac9b253-9236-4765-82fe-9e8a3b03627e.png)
+![SecurityAdministratorUserAccountSearch.png](/quandis/.attachments/SecurityAdministratorUserAccountSearch-cac9b253-9236-4765-82fe-9e8a3b03627e.png)
 
 ## Group Access
 

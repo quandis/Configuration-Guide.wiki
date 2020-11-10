@@ -3,7 +3,7 @@
 
 Assume we have a spreadsheet of work items that we want to divvy up among our employees. Below is a simple spreadsheet of such:
 
-![image.png](/.attachments/image-28e99c99-14cc-4de9-be44-1e09e1cf28b2.png)
+![image.png](/quandis/.attachments/image-28e99c99-14cc-4de9-be44-1e09e1cf28b2.png)
 
 To load this data as an ad-hoc worklist, you must include a `Template` column to define the name of the worklist you are creating (or adding to). In this example, we've chosen to name our worklist `Worklist Walkthrough`.
 
@@ -11,7 +11,7 @@ To load this data as an ad-hoc worklist, you must include a `Template` column to
 
 Upon dropping a spreadsheet onto the Worklist dashboard, QBO will prompt you for some information:
 
-![image.png](/.attachments/image-5d770a60-9a57-4b78-9a4d-48b9058a1b5d.png)
+![image.png](/quandis/.attachments/image-5d770a60-9a57-4b78-9a4d-48b9058a1b5d.png)
 
 |Prompt|Description|
 |-|-|

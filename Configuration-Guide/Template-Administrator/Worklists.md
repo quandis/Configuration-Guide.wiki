@@ -6,20 +6,20 @@
 
 # Home Page
 
-The `Worklists` Home Page works in accordance with [Home Pages](/Configuration-Guide/Template-Administrator#home-pages).
+The `Worklists` Home Page works in accordance with [Home Pages](/quandis/Configuration-Guide/Template-Administrator#home-pages).
 
 ## Search Results
 
-The `Worklist` Search Results work in accordance with [Search Results](/Configuration-Guide/Template-Administrator#search-results).
+The `Worklist` Search Results work in accordance with [Search Results](/quandis/Configuration-Guide/Template-Administrator#search-results).
 
-- [Custom Options](/Configuration-Guide/Template-Administrator/Bulk-Operations#worklist)
+- [Custom Options](/quandis/Configuration-Guide/Template-Administrator/Bulk-Operations#worklist)
 
 # Summary Page
 
-The `Worklist` Summary Pages work in accordance with [Summary Pages](/Configuration-Guide/Template-Administrator#summary-pages).
+The `Worklist` Summary Pages work in accordance with [Summary Pages](/quandis/Configuration-Guide/Template-Administrator#summary-pages).
 
-- [Extranet](/Configuration-Guide/Template-Administrator/Properties#Extranet)
-- [Method](/Configuration-Guide/Template-Administrator/Properties#method)
+- [Extranet](/quandis/Configuration-Guide/Template-Administrator/Properties#Extranet)
+- [Method](/quandis/Configuration-Guide/Template-Administrator/Properties#method)
 
 | **Custom Option** | **Description** |
 | - | - |
@@ -27,5 +27,5 @@ The `Worklist` Summary Pages work in accordance with [Summary Pages](/Configurat
 
 | **Configuration Panel** | **Description** |
 | - | - |
-| Team Matrix | The `Team Matrix` works in accordance with the [Rules Engine](/Configuration-Guide/Rules-Administrator/Matrices) and is used for setting the `Team` when calculated. |
-| Audit Matrix | The `Audit Matrix` works in accordance with the [Rules Engine](/Configuration-Guide/Rules-Administrator/Matrices) and is used for setting the `Audit Measure` when calculated. |
+| Team Matrix | The `Team Matrix` works in accordance with the [Rules Engine](/quandis/Configuration-Guide/Rules-Administrator/Matrices) and is used for setting the `Team` when calculated. |
+| Audit Matrix | The `Audit Matrix` works in accordance with the [Rules Engine](/quandis/Configuration-Guide/Rules-Administrator/Matrices) and is used for setting the `Audit Measure` when calculated. |

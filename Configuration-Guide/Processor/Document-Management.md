@@ -6,13 +6,13 @@ Document Management includes imaging, generation and revision tracking.
 
 # Home Page
 
-The `Document` Home Page works in accordance with [Home Pages](/Configuration-Guide/Processor#home-pages).
+The `Document` Home Page works in accordance with [Home Pages](/quandis/Configuration-Guide/Processor#home-pages).
 
 ## Search Results
 
-Upload one or more files by [dragging-and-dropping](#Drag-and-Drop-files-to-upload) onto the `Documents` panel and store in the default [Imaging](/Configuration-Guide/Template-Administrator/Document-Management#imaging) repository.
+Upload one or more files by [dragging-and-dropping](#Drag-and-Drop-files-to-upload) onto the `Documents` panel and store in the default [Imaging](/quandis/Configuration-Guide/Template-Administrator/Document-Management#imaging) repository.
 
-`Documents` operate in accordance with [search results](/Configuration-Guide/Processor#search-results).
+`Documents` operate in accordance with [search results](/quandis/Configuration-Guide/Processor#search-results).
 
 | New Option | Description |
 | - | - |
@@ -23,7 +23,7 @@ Upload one or more files by [dragging-and-dropping](#Drag-and-Drop-files-to-uplo
 | Custom Option | Description |
 | - | - |
 | Toggle Description | Toggle the view of `Description` properties. |
-| Include Relatives | Toggle the view and include related documents  for `Child` classes found on the  [Summary Page](/Configuration-Guide/Processor#summary-pages). |
+| Include Relatives | Toggle the view and include related documents  for `Child` classes found on the  [Summary Page](/quandis/Configuration-Guide/Processor#summary-pages). |
 | Show Templates | Toggle the view of templates to generate new documents. |
 | [Zip and Download](#Zip-and-Download) | Download a zip file containing the selected documents. |
 | [Zip and Save](#Zip-and-Save) | Create a new zip file containing the selected documents. |

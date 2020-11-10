@@ -8,7 +8,7 @@ The `CellsEngine` uses Aspose Cells to merge data into an MS Excel spreadsheet. 
 
 To identify where to inject data, use Excel's Name Manager, found on the Formulas ribbon.  In the image below, note that the Comment of each of the named ranges:
 
-![image.png](/.attachments/image-a347096c-0df9-4664-9596-85d8917d1c75.png)
+![image.png](/quandis/.attachments/image-a347096c-0df9-4664-9596-85d8917d1c75.png)
 
 Comments that begin with `?=` are processed by the `CellsGenerator`.
 
@@ -27,13 +27,13 @@ Usually, the output of a qbo3 method signature includes columns you may not need
 
 In the image below, we have three columns from qbo3 (FirstName, LastName, ContactID), and 1 new column (Type) that will be intended for user data entry later.
 
-![image.png](/.attachments/image-9697132c-99cc-4e85-bf80-2f2c7a21ca88.png)
+![image.png](/quandis/.attachments/image-9697132c-99cc-4e85-bf80-2f2c7a21ca88.png)
 
 ### Customizing Column Headers
 
 If the Excel column headers do not match the output from a method signature, you can create a mapping range similar to that pictured below:
 
-![image.png](/.attachments/image-8165b9c0-a458-45a5-be62-694d572f1d8e.png)
+![image.png](/quandis/.attachments/image-8165b9c0-a458-45a5-be62-694d572f1d8e.png)
 
 - The named range to inject data into is named `WithMapping`
 - The mapping between `WithMapping` column headers and the data column headers must be named `WithMappingMap`
@@ -49,7 +49,7 @@ For the Type column, let's force the users to enter one of a limited number of t
 
 In a new worksheet (named 'Lookup'), we will define another named range called `Options`, with a single column `ObjectType` (matching qbo3's `ObjectType.ObjectType` columns.
 
-![image.png](/.attachments/image-b3cb3433-ab3a-4345-a810-c212639c2662.png)
+![image.png](/quandis/.attachments/image-b3cb3433-ab3a-4345-a810-c212639c2662.png)
 
 In the Name Manager's `Options` range, enter the following comments: `?=ObjectType/List?Object=ContactMethod`
 
@@ -60,7 +60,7 @@ Lastly, highlight the cells to be validated. Then, from the Data ribbon, select 
 - Allow: List
 - Source: `=OFFSET(Lookup!$E$4,0,0,COUNTA(Lookup!$E:$E),1)`
 
-![image.png](/.attachments/image-c57f9e99-2b6c-449f-a350-7dbdc824824f.png)
+![image.png](/quandis/.attachments/image-c57f9e99-2b6c-449f-a350-7dbdc824824f.png)
 
 > The Source formula allows all distinct values starting on the Lookup worksheet's cell E4, and all rows below E4 that are not empty.
 

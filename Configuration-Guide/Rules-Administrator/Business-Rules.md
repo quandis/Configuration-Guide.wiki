@@ -6,11 +6,11 @@ Enforce `Business Rules` at the application tier using custom plugins.
 
 # Home Page
 
-The `Business Rule` Home Page works in accordance with [Home Pages](/Configuration-Guide/Rules-Administrator#home-pages).
+The `Business Rule` Home Page works in accordance with [Home Pages](/quandis/Configuration-Guide/Rules-Administrator#home-pages).
 
 # Summary Page
 
-The `Business Rule` Summary Page works in accordance with [Home Pages](/Configuration-Guide/Rules-Administrator#summary-pages).
+The `Business Rule` Summary Page works in accordance with [Home Pages](/quandis/Configuration-Guide/Rules-Administrator#summary-pages).
 
 | Custom Option | Description |
 | - | - |
@@ -26,6 +26,6 @@ Set the `Validator Plugin` property for the `BusinessRule` to determine which pl
 
 | Validator Plugin | Description |
 | - | - |
-| [RuleValidator](/Configuration-Guide/Rules-Administrator/Business-Rules/RuleValidator) | Set the `Validator` property to a valid XSLT file to perform validation against an XML document. |
+| [RuleValidator](/quandis/Configuration-Guide/Rules-Administrator/Business-Rules/RuleValidator) | Set the `Validator` property to a valid XSLT file to perform validation against an XML document. |
 
 

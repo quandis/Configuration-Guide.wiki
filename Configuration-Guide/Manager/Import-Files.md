@@ -6,16 +6,16 @@ The Import File module allows for easy creation and execution of imports using s
 
 # Home Page
 
-The `Import File` Home Page works in accordance with [Home Pages](/Configuration-Guide/Manager#home-pages).
+The `Import File` Home Page works in accordance with [Home Pages](/quandis/Configuration-Guide/Manager#home-pages).
 
 ## Upload a spreadsheet or text file
 
 Import data by dragging-and-dropping files.
 
-1. Select an ```Import File Template``` from the [Dashboard](/Configuration-Guide/Manager#dashboard)
+1. Select an ```Import File Template``` from the [Dashboard](/quandis/Configuration-Guide/Manager#dashboard)
 2. Drag-and-drop a file onto the ```Information Banner``` to import data
 
-![ManagerImportFileHome.png](/.attachments/ManagerImportFileHome-52b74e4b-3d46-4cff-8ae8-7f2cc02e4fb0.png)
+![ManagerImportFileHome.png](/quandis/.attachments/ManagerImportFileHome-52b74e4b-3d46-4cff-8ae8-7f2cc02e4fb0.png)
 
 ## Batch Apply
 
@@ -28,7 +28,7 @@ Batch apply an ```Operation``` to the results of a ```Statement```.
 5. Preview the results and view in the Preview panel
 6. Apply the Action to the Query
 
-![ManagerImportFileBatchApply.png](/.attachments/ManagerImportFileBatchApply-7029803f-1a31-415b-8800-77899be6f074.png)
+![ManagerImportFileBatchApply.png](/quandis/.attachments/ManagerImportFileBatchApply-7029803f-1a31-415b-8800-77899be6f074.png)
 
 ## Test Harness
 
@@ -36,4 +36,4 @@ The Test Harness allows for importing XML and should only be used by advanced us
 
 # Summary Page
 
-The `Import File` Summary Page works in accordance with [Summary Pages](/Configuration-Guide/Manager#summary-pages).
+The `Import File` Summary Page works in accordance with [Summary Pages](/quandis/Configuration-Guide/Manager#summary-pages).

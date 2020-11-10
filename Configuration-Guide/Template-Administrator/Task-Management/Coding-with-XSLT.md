@@ -2,15 +2,15 @@
 
 # Overview
 
-Use [Mapped Values](/Configuration-Guide/Template-Administrator/Task-Management/GUI-Designer#mapped-value) and [XSLT Extensions](/Configuration-Guide/Template-Administrator/XSLT-Extensions) within any XSLT.  If the standard QBO layouts don't cover your use cases, you can create your own UI using XSLT.
+Use [Mapped Values](/quandis/Configuration-Guide/Template-Administrator/Task-Management/GUI-Designer#mapped-value) and [XSLT Extensions](/quandis/Configuration-Guide/Template-Administrator/XSLT-Extensions) within any XSLT.  If the standard QBO layouts don't cover your use cases, you can create your own UI using XSLT.
 
-From the Task Template [Summary Page](/Configuration-Guide/Template-Administrator/Task-Management#summary-page) page, click on the edit icon:
+From the Task Template [Summary Page](/quandis/Configuration-Guide/Template-Administrator/Task-Management#summary-page) page, click on the edit icon:
 
-![TemplateTaskTemplateCodingWithXSLT.png](/.attachments/TemplateTaskTemplateCodingWithXSLT-5df4471b-815a-4e75-ba21-c4b19e40fe57.png)
+![TemplateTaskTemplateCodingWithXSLT.png](/quandis/.attachments/TemplateTaskTemplateCodingWithXSLT-5df4471b-815a-4e75-ba21-c4b19e40fe57.png)
 
 This brings you to a fiddle where you can experiment with the XSLT layout:
 
-![TemplateTaskTemplateCodingWithXSLTLayout.png](/.attachments/TemplateTaskTemplateCodingWithXSLTLayout-d9fd025c-615e-4870-84bb-c5ba22ca0d4a.png)
+![TemplateTaskTemplateCodingWithXSLTLayout.png](/quandis/.attachments/TemplateTaskTemplateCodingWithXSLTLayout-d9fd025c-615e-4870-84bb-c5ba22ca0d4a.png)
 
 Let's start with a basic XSLT:
 

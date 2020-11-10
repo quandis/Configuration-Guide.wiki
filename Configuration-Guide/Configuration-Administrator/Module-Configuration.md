@@ -56,7 +56,7 @@ QBO classes contain a Status property, and the UI renders a drop down list of st
 |Sequence|No|An integer representing the order the status should be displayed in.|
 |CssClass|No|When specified, the style applied to the UI when a row contains an object in the matching status.|
 
-![PowerUser.Status.Edit.png](/.attachments/PowerUser.Status.Edit-a051127d-532d-4405-b6d1-9b6d15ab1451.png =400x)
+![PowerUser.Status.Edit.png](/quandis/.attachments/PowerUser.Status.Edit-a051127d-532d-4405-b6d1-9b6d15ab1451.png =400x)
 
 
 # Type Enumeration
@@ -72,7 +72,7 @@ QBO classes contain a {ClassName}Type property, and the UI renders a drop down l
 |Sequence|No|An integer representing the order the status should be displayed in.|
 |CssClass|No|When specified, the style applied to the UI when a row contains an object in the matching status.|
 
-![PowerUser.Type.Edit.png](/.attachments/PowerUser.Type.Edit-cd11153c-f575-49a2-b099-77bbc50bbdb0.png =400x)
+![PowerUser.Type.Edit.png](/quandis/.attachments/PowerUser.Type.Edit-cd11153c-f575-49a2-b099-77bbc50bbdb0.png =400x)
 
 # Labels (a.k.a. Collections)
 
@@ -92,9 +92,9 @@ Power users may define an unlimited number of possible labels for a class, and a
 |Status|No|Power-user defined.|
 |Type|No|Power-user defined.|
 
-![PowerUser.Label.Edit.png](/.attachments/PowerUser.Label.Edit-25b5b742-cb73-4643-a247-9172c5581f79.png)
+![PowerUser.Label.Edit.png](/quandis/.attachments/PowerUser.Label.Edit-25b5b742-cb73-4643-a247-9172c5581f79.png)
 
 Once a label has been defined by a power user, end users may apply the label to one or more objects via search panels:
 
-![PowerUser.Label.Apply.png](/.attachments/PowerUser.Label.Apply-b3adc882-4de0-4714-a76e-c9310237d217.png)
+![PowerUser.Label.Apply.png](/quandis/.attachments/PowerUser.Label.Apply-b3adc882-4de0-4714-a76e-c9310237d217.png)
 

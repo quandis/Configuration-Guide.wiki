@@ -4,7 +4,7 @@
 
 The `AmazonS3` repository plugin allows for remotely stored documents via an Amazon S3 bucket.
 
-- Use [Overrides](/Configuration-Guide/Configuration-Administrator/Overrides) to set credentials
+- Use [Overrides](/quandis/Configuration-Guide/Configuration-Administrator/Overrides) to set credentials
 
 | Property | Type | Description |
 | - | - | - |

@@ -6,9 +6,9 @@ The Rules Administrator role is designed for users that maintain rules applied t
 
 | Feature | Description |
 | - | - |
-| [Matrices](/Configuration-Guide/Rules-Administrator/Matrices) | The `Matrix` module provides is an inference-based rules engine which provides weighted recommendations. |
-| [Linked Objects](/Configuration-Guide/Rules-Administrator/Linked-Objects) | Link `Document` templates with `Contacts`, `Organizations`, `States` or other templates including `Process`, `Task` and `Workflow`. |
-| [Business Rules](/Configuration-Guide/Rules-Administrator/Business-Rules) | Enforce `Business Rules` at the application tier using custom plugins. |
+| [Matrices](/quandis/Configuration-Guide/Rules-Administrator/Matrices) | The `Matrix` module provides is an inference-based rules engine which provides weighted recommendations. |
+| [Linked Objects](/quandis/Configuration-Guide/Rules-Administrator/Linked-Objects) | Link `Document` templates with `Contacts`, `Organizations`, `States` or other templates including `Process`, `Task` and `Workflow`. |
+| [Business Rules](/quandis/Configuration-Guide/Rules-Administrator/Business-Rules) | Enforce `Business Rules` at the application tier using custom plugins. |
 
 # Main Menu
 
@@ -19,16 +19,16 @@ The Main Menu provides permission driven links to template managed [Home Pages](
 3. The `Search` input on the main menu allows for finding matching records based on configured `Search Terms` and `Filters`
 4. The `Notifications` menu option will render any configured notifications for the current page
 
-![RulesMainMenu.png](/.attachments/RulesMainMenu-b96356ad-93d7-4458-933d-27d24f7610c4.png)
+![RulesMainMenu.png](/quandis/.attachments/RulesMainMenu-b96356ad-93d7-4458-933d-27d24f7610c4.png)
 
 # Home Pages
 
-Home Pages work in accordance with [Manager Home Pages](/Configuration-Guide/Manager#home-pages).
+Home Pages work in accordance with [Manager Home Pages](/quandis/Configuration-Guide/Manager#home-pages).
 
 ## Search Results
 
-Search Results work in accordance with [Manager Search Results](/Configuration-Guide/Manager#search-results).
+Search Results work in accordance with [Manager Search Results](/quandis/Configuration-Guide/Manager#search-results).
 
 # Summary Pages
 
-Summary Pages work in accordance with [Manager Summary Pages](/Configuration-Guide/Manager#summary-pages).
+Summary Pages work in accordance with [Manager Summary Pages](/quandis/Configuration-Guide/Manager#summary-pages).

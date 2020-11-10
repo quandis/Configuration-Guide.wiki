@@ -12,14 +12,14 @@ The Options Menu allows for bulk operations.
 | - | - |
 | Change Status | Change the ```Status``` of the selected records. |
 | Change Type | Change the ```Type``` of the selected records. |
-| Add Label | Add a ```Label``` to the selected records or [search results](/Configuration-Guide/Manager#search-results). |
-| Remove Label | Remove a ```Label``` from the selected records or [search results](/Configuration-Guide/Manager#search-results). |
-| [Batch Apply](#Batch-Apply) | Batch apply an operation to the selected records or [search results](/Configuration-Guide/Manager#search-results). |
+| Add Label | Add a ```Label``` to the selected records or [search results](/quandis/Configuration-Guide/Manager#search-results). |
+| Remove Label | Remove a ```Label``` from the selected records or [search results](/quandis/Configuration-Guide/Manager#search-results). |
+| [Batch Apply](#Batch-Apply) | Batch apply an operation to the selected records or [search results](/quandis/Configuration-Guide/Manager#search-results). |
 | Delete | Delete the selected records.  |
 
 ## Batch Apply
 
-Batch apply an operation to the selected records or [search results](/Configuration-Guide/Manager#search-results).
+Batch apply an operation to the selected records or [search results](/quandis/Configuration-Guide/Manager#search-results).
 
 > Parameters must be provided in the form of Name1=Value1&Name2=Value2... and can be substituted with values from the search results by encompassing the column name with { and } (e.g. ContactID={ContactID}).
 
@@ -29,7 +29,7 @@ Batch apply an operation to the selected records or [search results](/Configurat
 4. Create an ```Import File``` to store the results of the batch operation
 5. Create a ```Job``` by scheduling the re occurrence of the batch operation
 
-![ManagerContactHomeBatchApply.png](/.attachments/ManagerContactHomeBatchApply-19811259-866c-4a67-ae7a-17d3703b75d7.png)
+![ManagerContactHomeBatchApply.png](/quandis/.attachments/ManagerContactHomeBatchApply-19811259-866c-4a67-ae7a-17d3703b75d7.png)
 
 # Custom Options Menu
 
@@ -46,7 +46,7 @@ The Bucket Custom Options Menu allows for bucket management.
 
 ## Documents
 
-The Manager role enables additional functionality to [Processor Document Management](/Configuration-Guide/Processor/Document-Management).
+The Manager role enables additional functionality to [Processor Document Management](/quandis/Configuration-Guide/Processor/Document-Management).
 
 | **Operation** | **Description** |
 | - | - |

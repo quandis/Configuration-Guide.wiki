@@ -2,7 +2,7 @@
 
 # Overview
 
-See [ExcelEngine](/Configuration-Guide/Template-Administrator/Import-Files/ExcelEngine).
+See [ExcelEngine](/quandis/Configuration-Guide/Template-Administrator/Import-Files/ExcelEngine).
 
 The BatchEngine supports processing spreadsheets (typically MS Excel or CSV).
 
@@ -10,7 +10,7 @@ The BatchEngine supports processing spreadsheets (typically MS Excel or CSV).
 
 # Parameters
 
-See [ExcelEngine](/Configuration-Guide/Template-Administrator/Import-Files/ExcelEngine#parameters).
+See [ExcelEngine](/quandis/Configuration-Guide/Template-Administrator/Import-Files/ExcelEngine#parameters).
 
 ClassName
 

@@ -2,29 +2,29 @@
 
 # Overview
 
-The Processor role is designed for users that perform daily operations assigned by a [Manager](/Configuration-Guide/Manager).
+The Processor role is designed for users that perform daily operations assigned by a [Manager](/quandis/Configuration-Guide/Manager).
 
 | Feature | Description |
 | - | - |
-| [Document Management](/Configuration-Guide/Processor/Document-Management) | Document Management includes imaging, generation and revision tracking. |
-| [Messaging](/Configuration-Guide/Processor/Messaging) | Messaging includes sending and receiving messages to email recipients with attachments. |
-| [Worklists](/Configuration-Guide/Processor/Worklists) | Worklists provide a dashboard view of all work to be completed. |
+| [Document Management](/quandis/Configuration-Guide/Processor/Document-Management) | Document Management includes imaging, generation and revision tracking. |
+| [Messaging](/quandis/Configuration-Guide/Processor/Messaging) | Messaging includes sending and receiving messages to email recipients with attachments. |
+| [Worklists](/quandis/Configuration-Guide/Processor/Worklists) | Worklists provide a dashboard view of all work to be completed. |
 
 # Main Menu
 
 The Main Menu provides permission driven links to [Home Pages](#Home-Pages).
 
-1. The `Home` menu option will redirect to [Worklists](/Configuration-Guide/Processor/Worklists) by default
-2. The [Get next item](#Get-next-item) menu option will redirect to the next most important [Task](/Configuration-Guide/Processor/Worklists#members)
+1. The `Home` menu option will redirect to [Worklists](/quandis/Configuration-Guide/Processor/Worklists) by default
+2. The [Get next item](#Get-next-item) menu option will redirect to the next most important [Task](/quandis/Configuration-Guide/Processor/Worklists#members)
 3. The `Sign out` menu option is used to sign out of the system
 4. The `Search` input on the main menu allows for finding matching records based on configured `Search Terms` and `Filters`
 5. The `Notifications` menu option will render any configured notifications for the current page
 
-![ProcessorMainMenu.png](/.attachments/ProcessorMainMenu-fffff782-bedc-4e8c-bdea-da5e25b1d1f9.png)
+![ProcessorMainMenu.png](/quandis/.attachments/ProcessorMainMenu-fffff782-bedc-4e8c-bdea-da5e25b1d1f9.png)
 
 ## Get next item
 
-Clicking `Get next item` will start the next most important `Worklist Member`, which is usually a [Task](/Configuration-Guide/Processor/Worklists#members).  The first item in the list of active `Members` is started for the `User`.
+Clicking `Get next item` will start the next most important `Worklist Member`, which is usually a [Task](/quandis/Configuration-Guide/Processor/Worklists#members).  The first item in the list of active `Members` is started for the `User`.
 
 > Note: `Start` and `Assigned Person` properties will be set for the `Member` when started.
 
@@ -63,7 +63,7 @@ The `Search Results` panel will render all matching records by using the `Search
 7. Clicking the `Popout` link from the search results will create a panel for the [Summary Page](#Summary-Pages)
 8. Clicking the `Edit` link from the search results will toggle the update view for the corresponding record
 
-![ProcessorContactHomeSearchResults.png](/.attachments/ProcessorContactHomeSearchResults-b88df945-aae6-41aa-80fb-cd68587fe3ba.png)
+![ProcessorContactHomeSearchResults.png](/quandis/.attachments/ProcessorContactHomeSearchResults-b88df945-aae6-41aa-80fb-cd68587fe3ba.png)
 
 # Summary Pages
 
@@ -77,4 +77,4 @@ Home page [search results](#search-results) will redirect to the Summary page fo
 6. `Processes` and configured `Process Templates` operate in accordance with [search results](#search-results)
 7. Generic `Children` operate in accordance with [search results](#search-results) which include `Contacts`, `Documents`, `Ledgers`, `Messages`, `Scores` and `Tasks`
 
-![ProcessorContactSummary.png](/.attachments/ProcessorContactSummary-0ce1eeb6-e128-4199-a095-a07333a967c2.png)
+![ProcessorContactSummary.png](/quandis/.attachments/ProcessorContactSummary-0ce1eeb6-e128-4199-a095-a07333a967c2.png)

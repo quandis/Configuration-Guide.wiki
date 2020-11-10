@@ -8,7 +8,7 @@ The `PdfMerge` plugin supports merging parameters with an XSLT transform to gene
 
 Use parameters to drive PDF formatting.
 
-- [Batch Apply](/Configuration-Guide/Manager/Bulk-Operations#batch-apply)
+- [Batch Apply](/quandis/Configuration-Guide/Manager/Bulk-Operations#batch-apply)
 
 | Parameter | Type | Description |
 | - | - | - |

@@ -20,19 +20,19 @@ To configure QBO to handle [Freddie Mac's Flex Mod](https://sf.freddiemac.com/wo
 The Scoring module includes a number of plugins to support analytics, the most popular one being Excel. In this walk through we will use a scoring model based in Excel.
 
 ### Creating the model in Excel
-After analyzing the Flex Mod reference guide, we [created a spreadsheet](/.attachments/Freddie.Flex.Mod-beab30ec-1896-40eb-a96c-be74475d391c.xlsx) that implements the calculations required. The spreadsheet was designed with three columns:
+After analyzing the Flex Mod reference guide, we [created a spreadsheet](/quandis/.attachments/Freddie.Flex.Mod-beab30ec-1896-40eb-a96c-be74475d391c.xlsx) that implements the calculations required. The spreadsheet was designed with three columns:
 
 - Pre-mod inputs
 - Capitalization calculations
 - Guidelines
 
-![image.png](/.attachments/image-218e8eb8-af8c-4d04-9cbc-0f9092f5762f.png)
+![image.png](/quandis/.attachments/image-218e8eb8-af8c-4d04-9cbc-0f9092f5762f.png)
 
 In order to map data from QBO into the spreadsheet, 
 
 QBO will need to push data into this spreadsheet, and extract data from it.  To push data into the spreadsheet, we use Excel's Name Manager:
 
-![image.png](/.attachments/image-e8db4241-d3a0-4f19-962c-61a2a9bcba7f.png)
+![image.png](/quandis/.attachments/image-e8db4241-d3a0-4f19-962c-61a2a9bcba7f.png)
 
 Any of the Names can be extract by QBO, such as:
 
@@ -55,7 +55,7 @@ Once configured at tested entirely in Excel, we're ready to load the model into 
 
 From Design > Scores, we create a new Score Template and upload our Excel model as the Rendering template for the Score:
 
-![image.png](/.attachments/image-ab524e3a-4560-46c7-a5c1-c0453b12a5af.png)
+![image.png](/quandis/.attachments/image-ab524e3a-4560-46c7-a5c1-c0453b12a5af.png)
 
 A few items to note:
 
@@ -77,13 +77,13 @@ We can upload a spreadsheet using the Batch engine. For demonstration purposes, 
 
 After dragging and dropping our spreadsheet onto the QBO Batch Engine import, we can see the imported results:
 
-![image.png](/.attachments/image-c037d2b7-09b6-4163-8582-076e52bf236b.png)
+![image.png](/quandis/.attachments/image-c037d2b7-09b6-4163-8582-076e52bf236b.png)
 
 ## Review the Output
 
 Now that we've calculate the Flex Mod score for a bunch of loans, we can navigate to Home > Scores, click on the Flex Mod template, and see the results:
 
-![image.png](/.attachments/image-f89b10f8-cb4e-4497-85c7-45004b56dd34.png)
+![image.png](/quandis/.attachments/image-f89b10f8-cb4e-4497-85c7-45004b56dd34.png)
 
 Each data point we chose to extract from the Excel model is provided as a column, and we have a row for each of the loans that we calculate the score for.
 

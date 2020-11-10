@@ -27,38 +27,38 @@ Baseline `Roles` are included in the `Security Package` and control functional p
 - Users may be a `Member` of multiple `Roles`
 - `Roles` can be customized using `Permissions`
 
-| Feature | [Processor](/Configuration-Guide/Processor) | [Manager](/Configuration-Guide/Manager) | [Template Administrator](/Configuration-Guide/Template-Administrator) | [Security Administrator](/Configuration-Guide/Security-Administrator) | [Rules Administrator](/Configuration-Guide/Rules-Administrator) | [Configuration Administrator](/Configuration-Guide/Configuration-Administrator) |
+| Feature | [Processor](/quandis/Configuration-Guide/Processor) | [Manager](/quandis/Configuration-Guide/Manager) | [Template Administrator](/quandis/Configuration-Guide/Template-Administrator) | [Security Administrator](/quandis/Configuration-Guide/Security-Administrator) | [Rules Administrator](/quandis/Configuration-Guide/Rules-Administrator) | [Configuration Administrator](/quandis/Configuration-Guide/Configuration-Administrator) |
 | - | - | - | - | - | - | - |
-| Accounting | [Yes](/Configuration-Guide/Processor#home-pages) | [Yes](/Configuration-Guide/Manager#home-pages) | [Yes](/Configuration-Guide/Template-Administrator/Accounting) | | | |
-| Buckets | [Yes](/Configuration-Guide/Processor#home-pages) | [Yes](/Configuration-Guide/Manager/Buckets) | [Yes](/Configuration-Guide/Template-Administrator/Buckets) | | | |
-| CRM | [Yes](/Configuration-Guide/Processor#home-pages) | [Yes](/Configuration-Guide/Manager/CRM) | [Yes](/Configuration-Guide/Template-Administrator/CRM) | | | [Yes](/Configuration-Guide/Configuration-Administrator/CRM-Configuration) |
-| Document Management | [Yes](/Configuration-Guide/Processor/Document-Management) | [Yes](/Configuration-Guide/Manager/Document-Management) | [Yes](/Configuration-Guide/Template-Administrator/Document-Management) | | | |
-| Import Files | | [Yes](/Configuration-Guide/Manager/Import-Files) | [Yes](/Configuration-Guide/Template-Administrator/Import-Files) | | | |
-| Labels | [Yes](/Configuration-Guide/Processor#home-pages) | [Yes](/Configuration-Guide/Manager#home-pages) | [Yes](/Configuration-Guide/Template-Administrator/Labels) | | | |
-| Messaging | [Yes](/Configuration-Guide/Processor/Messaging) | [Yes](/Configuration-Guide/Manager/Messaging) | [Yes](/Configuration-Guide/Template-Administrator/Messaging) | | | |
-| Process Management | [Yes](/Configuration-Guide/Processor#home-pages) | [Yes](/Configuration-Guide/Manager#home-pages) | [Yes](/Configuration-Guide/Template-Administrator/Process-Management) | | | |
-| Reports | [Yes](/Configuration-Guide/Processor#home-pages) | [Yes](/Configuration-Guide/Manager#home-pages) | [Yes](/Configuration-Guide/Template-Administrator/Reports) | | | |
-| Scoring | [Yes](/Configuration-Guide/Processor#home-pages) | [Yes](/Configuration-Guide/Manager/Scoring) | [Yes](/Configuration-Guide/Template-Administrator/Scoring) | | | |
-| Task Management | [Yes](/Configuration-Guide/Processor/Worklists#members) | [Yes](/Configuration-Guide/Manager#home-pages) | [Yes](/Configuration-Guide/Template-Administrator/Task-Management) | | | |
-| Workflow | | [Yes](/Configuration-Guide/Manager#home-pages) | [Yes](/Configuration-Guide/Template-Administrator/Workflow) | | | |
-| Worklists | [Yes](/Configuration-Guide/Processor/Worklists) | [Yes](/Configuration-Guide/Manager/Worklists) | [Yes](/Configuration-Guide/Template-Administrator/Worklists) | | | |
-| Bulk Operations | | [Yes](/Configuration-Guide/Manager/Bulk-Operations) | [Yes](/Configuration-Guide/Template-Administrator/Bulk-Operations) | [Yes](/Configuration-Guide/Security-Administrator/Bulk-Operations) | | |
-| Manage User Accounts | | | | [Yes](/Configuration-Guide/Security-Administrator/User-Accounts) | | |
-| Manage Security Roles | | | | [Yes](/Configuration-Guide/Security-Administrator/Roles) | | |
-| Manage Group Access | | | | [Yes](/Configuration-Guide/Security-Administrator#Group-Access) | | |
-| Restrict IP Addresses | | | | [Yes](/Configuration-Guide/Security-Administrator#IP-Addresses) | | |
-| Configure Rules Matrix | | | | | [Yes](/Configuration-Guide/Rules-Administrator/Matrices) | |
-| Manage Linked Objects | | | | | [Yes](/Configuration-Guide/Rules-Administrator/Linked-Objects) | |
-| Enforce Business Rules | | | | | [Yes](/Configuration-Guide/Rules-Administrator/Business-Rules) | |
-| Configuration Overrides | | | | | | [Yes](/Configuration-Guide/Configuration-Administrator/Overrides) |
-| Data Performance Tuning | | | | | | [Yes](/Configuration-Guide/Configuration-Administrator/Data-Tuning) |
-| Logging | | | | | | [Yes](/Configuration-Guide/Configuration-Administrator/Logging) |
-| Module Configuration | | | | | | [Yes](/Configuration-Guide/Configuration-Administrator/Module-Configuration) |
-| Plugins | | | | | | [Yes](/Configuration-Guide/Configuration-Administrator/Setup-Packages) |
-| Queuing | | [Yes](/Configuration-Guide/Manager/Bulk-Operations#batch-apply) | | | | [Yes](/Configuration-Guide/Configuration-Administrator/Queuing) |
-| Custom Routes | | | | | | [Yes](/Configuration-Guide/Configuration-Administrator/Custom-Routes) |
-| Custom Style Sheets | | | | | | [Yes](/Configuration-Guide/Configuration-Administrator/Style-Sheets) |
-| Main Menu Editor | | | | | | [Yes](/Configuration-Guide/Configuration-Administrator/Main-Menu) |
+| Accounting | [Yes](/quandis/Configuration-Guide/Processor#home-pages) | [Yes](/quandis/Configuration-Guide/Manager#home-pages) | [Yes](/quandis/Configuration-Guide/Template-Administrator/Accounting) | | | |
+| Buckets | [Yes](/quandis/Configuration-Guide/Processor#home-pages) | [Yes](/quandis/Configuration-Guide/Manager/Buckets) | [Yes](/quandis/Configuration-Guide/Template-Administrator/Buckets) | | | |
+| CRM | [Yes](/quandis/Configuration-Guide/Processor#home-pages) | [Yes](/quandis/Configuration-Guide/Manager/CRM) | [Yes](/quandis/Configuration-Guide/Template-Administrator/CRM) | | | [Yes](/quandis/Configuration-Guide/Configuration-Administrator/CRM-Configuration) |
+| Document Management | [Yes](/quandis/Configuration-Guide/Processor/Document-Management) | [Yes](/quandis/Configuration-Guide/Manager/Document-Management) | [Yes](/quandis/Configuration-Guide/Template-Administrator/Document-Management) | | | |
+| Import Files | | [Yes](/quandis/Configuration-Guide/Manager/Import-Files) | [Yes](/quandis/Configuration-Guide/Template-Administrator/Import-Files) | | | |
+| Labels | [Yes](/quandis/Configuration-Guide/Processor#home-pages) | [Yes](/quandis/Configuration-Guide/Manager#home-pages) | [Yes](/quandis/Configuration-Guide/Template-Administrator/Labels) | | | |
+| Messaging | [Yes](/quandis/Configuration-Guide/Processor/Messaging) | [Yes](/quandis/Configuration-Guide/Manager/Messaging) | [Yes](/quandis/Configuration-Guide/Template-Administrator/Messaging) | | | |
+| Process Management | [Yes](/quandis/Configuration-Guide/Processor#home-pages) | [Yes](/quandis/Configuration-Guide/Manager#home-pages) | [Yes](/quandis/Configuration-Guide/Template-Administrator/Process-Management) | | | |
+| Reports | [Yes](/quandis/Configuration-Guide/Processor#home-pages) | [Yes](/quandis/Configuration-Guide/Manager#home-pages) | [Yes](/quandis/Configuration-Guide/Template-Administrator/Reports) | | | |
+| Scoring | [Yes](/quandis/Configuration-Guide/Processor#home-pages) | [Yes](/quandis/Configuration-Guide/Manager/Scoring) | [Yes](/quandis/Configuration-Guide/Template-Administrator/Scoring) | | | |
+| Task Management | [Yes](/quandis/Configuration-Guide/Processor/Worklists#members) | [Yes](/quandis/Configuration-Guide/Manager#home-pages) | [Yes](/quandis/Configuration-Guide/Template-Administrator/Task-Management) | | | |
+| Workflow | | [Yes](/quandis/Configuration-Guide/Manager#home-pages) | [Yes](/quandis/Configuration-Guide/Template-Administrator/Workflow) | | | |
+| Worklists | [Yes](/quandis/Configuration-Guide/Processor/Worklists) | [Yes](/quandis/Configuration-Guide/Manager/Worklists) | [Yes](/quandis/Configuration-Guide/Template-Administrator/Worklists) | | | |
+| Bulk Operations | | [Yes](/quandis/Configuration-Guide/Manager/Bulk-Operations) | [Yes](/quandis/Configuration-Guide/Template-Administrator/Bulk-Operations) | [Yes](/quandis/Configuration-Guide/Security-Administrator/Bulk-Operations) | | |
+| Manage User Accounts | | | | [Yes](/quandis/Configuration-Guide/Security-Administrator/User-Accounts) | | |
+| Manage Security Roles | | | | [Yes](/quandis/Configuration-Guide/Security-Administrator/Roles) | | |
+| Manage Group Access | | | | [Yes](/quandis/Configuration-Guide/Security-Administrator#Group-Access) | | |
+| Restrict IP Addresses | | | | [Yes](/quandis/Configuration-Guide/Security-Administrator#IP-Addresses) | | |
+| Configure Rules Matrix | | | | | [Yes](/quandis/Configuration-Guide/Rules-Administrator/Matrices) | |
+| Manage Linked Objects | | | | | [Yes](/quandis/Configuration-Guide/Rules-Administrator/Linked-Objects) | |
+| Enforce Business Rules | | | | | [Yes](/quandis/Configuration-Guide/Rules-Administrator/Business-Rules) | |
+| Configuration Overrides | | | | | | [Yes](/quandis/Configuration-Guide/Configuration-Administrator/Overrides) |
+| Data Performance Tuning | | | | | | [Yes](/quandis/Configuration-Guide/Configuration-Administrator/Data-Tuning) |
+| Logging | | | | | | [Yes](/quandis/Configuration-Guide/Configuration-Administrator/Logging) |
+| Module Configuration | | | | | | [Yes](/quandis/Configuration-Guide/Configuration-Administrator/Module-Configuration) |
+| Plugins | | | | | | [Yes](/quandis/Configuration-Guide/Configuration-Administrator/Setup-Packages) |
+| Queuing | | [Yes](/quandis/Configuration-Guide/Manager/Bulk-Operations#batch-apply) | | | | [Yes](/quandis/Configuration-Guide/Configuration-Administrator/Queuing) |
+| Custom Routes | | | | | | [Yes](/quandis/Configuration-Guide/Configuration-Administrator/Custom-Routes) |
+| Custom Style Sheets | | | | | | [Yes](/quandis/Configuration-Guide/Configuration-Administrator/Style-Sheets) |
+| Main Menu Editor | | | | | | [Yes](/quandis/Configuration-Guide/Configuration-Administrator/Main-Menu) |
 
 # Definitions
 
@@ -72,8 +72,8 @@ The following definitions apply to all QBO documentation:
 |ClassName|A class (or database table) that manipulates and stores data, and typically offers additional functionality. For example, the Message class stores messages, and can send and receive email.|
 |Operation|A function offered by a class, such as Search, Save or Send (in the class of emailing messages).|
 |Parameters|Key value pairs passed to a QBO method signature. For example, `Contact/Save?FirstName=Adam&LastName=Apple` has two parameters: <br/><br/> `FirstName=Adam`<br/>`LastName=Apple`<br/><br/>When specifying more than one parameter, the parameters should be separated by an ampersand `&`.|
-|Home Page|A dashboard view of all records in class, typically including the ability to search for records using smart search, or by clicking on a portion of a dashboard.<br/><br/>For example the Organiztion home page:<br/> ![image.png](/.attachments/image-3a1d8c5c-78ef-4873-8229-7da50166cc42.png =400x)|
-|Summary Page|A view of a single record in a class, with panels for related ancestors and descendants.<br/><br/>For example, the Organization summary page:<br/> ![image.png](/.attachments/image-a0378e5c-92c1-4f65-af4e-fb916ff202f5.png =400x)|
+|Home Page|A dashboard view of all records in class, typically including the ability to search for records using smart search, or by clicking on a portion of a dashboard.<br/><br/>For example the Organiztion home page:<br/> ![image.png](/quandis/.attachments/image-3a1d8c5c-78ef-4873-8229-7da50166cc42.png =400x)|
+|Summary Page|A view of a single record in a class, with panels for related ancestors and descendants.<br/><br/>For example, the Organization summary page:<br/> ![image.png](/quandis/.attachments/image-a0378e5c-92c1-4f65-af4e-fb916ff202f5.png =400x)|
 
 # Page Hierarchy
 

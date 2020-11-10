@@ -6,7 +6,7 @@ Messaging provides the ability to generate, send and manage messages.
 
 # Home Page
 
-The `Message` Home Page works in accordance with [Home Pages](/Configuration-Guide/Template-Administrator#home-pages).
+The `Message` Home Page works in accordance with [Home Pages](/quandis/Configuration-Guide/Template-Administrator#home-pages).
 
 ## Add a Message Template
 
@@ -34,12 +34,12 @@ Add the following to include a one time access link when the parent of the `Mess
 
 # Summary Page
 
-The `Message` Summary Pages work in accordance with [Summary Pages](/Configuration-Guide/Template-Administrator#summary-pages).
+The `Message` Summary Pages work in accordance with [Summary Pages](/quandis/Configuration-Guide/Template-Administrator#summary-pages).
 
-- [Custom Types](/Configuration-Guide/Template-Administrator/Properties#Custom-Types)
-- [Custom Statuses](/Configuration-Guide/Template-Administrator/Properties#Custom-Statuses)
-- [Extranet](/Configuration-Guide/Template-Administrator/Properties#Extranet)
-- [Method](/Configuration-Guide/Template-Administrator/Properties#method)
+- [Custom Types](/quandis/Configuration-Guide/Template-Administrator/Properties#Custom-Types)
+- [Custom Statuses](/quandis/Configuration-Guide/Template-Administrator/Properties#Custom-Statuses)
+- [Extranet](/quandis/Configuration-Guide/Template-Administrator/Properties#Extranet)
+- [Method](/quandis/Configuration-Guide/Template-Administrator/Properties#method)
 
 | **Custom Option** | **Description** |
 | - | - |
@@ -48,6 +48,6 @@ The `Message` Summary Pages work in accordance with [Summary Pages](/Configurati
 
 | **Configuration Panel** | **Description** |
 | - | - |
-| To | `To` works in accordance with [Search Results](/Configuration-Guide/Template-Administrator#search-results) and allows for including **To** `Recipients` when a `Message` is created. |
-| Cc | `Cc` works in accordance with [Search Results](/Configuration-Guide/Template-Administrator#search-results) and allows for including **Cc** `Recipients` when a `Message` is created. |
-| Bcc | `Bcc` works in accordance with [Search Results](/Configuration-Guide/Template-Administrator#search-results) and allows for including **Bcc** `Recipients` when a `Message` is created. |
+| To | `To` works in accordance with [Search Results](/quandis/Configuration-Guide/Template-Administrator#search-results) and allows for including **To** `Recipients` when a `Message` is created. |
+| Cc | `Cc` works in accordance with [Search Results](/quandis/Configuration-Guide/Template-Administrator#search-results) and allows for including **Cc** `Recipients` when a `Message` is created. |
+| Bcc | `Bcc` works in accordance with [Search Results](/quandis/Configuration-Guide/Template-Administrator#search-results) and allows for including **Bcc** `Recipients` when a `Message` is created. |
