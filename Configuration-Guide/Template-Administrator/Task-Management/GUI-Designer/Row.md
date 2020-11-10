@@ -6,7 +6,7 @@ Fields can be organized into rows with one or two columns.
 
 ![TemplateTaskGUIDesignerRowProperties.png](/quandis/.attachments/TemplateTaskGUIDesignerRowProperties-e4b2bb6f-b698-4913-9c86-fec50f7dc175.png)
 
-The "Name" and "ID" fields are used to identify the row for use with custom [JavaScript](/quandis/Configuration-Guide/Template-Administrator/Task-Management/GUI-Designer#JavaScript).
+The "Name" and "ID" fields are used to identify the row for use with custom [JavaScript](/quandis/Configuration-Guide/wiki/Template-Administrator/Task-Management/GUI-Designer#JavaScript).
 
 ```xml
 <div class="row-fluid" id="row_1" name="row_1">...</div>

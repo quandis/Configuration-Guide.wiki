@@ -2,7 +2,7 @@
 
 # Overview
 
-Choose a `Task` layout by selecting **Choose Layout** from the custom options menu found within the [Summary Page](/quandis/Configuration-Guide/Template-Administrator/Task-Management#summary-page) or [Search Results](/quandis/Configuration-Guide/Template-Administrator/Task-Management#search-results).
+Choose a `Task` layout by selecting **Choose Layout** from the custom options menu found within the [Summary Page](/quandis/Configuration-Guide/wiki/Template-Administrator/Task-Management#summary-page) or [Search Results](/quandis/Configuration-Guide/wiki/Template-Administrator/Task-Management#search-results).
 
 - From the Layout panel, use the Layout drop-down to choose which Layout to apply.
 

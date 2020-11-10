@@ -6,7 +6,7 @@ Bulk operations are available by default for the Security Administrator role.  T
 
 # Options Menu
 
-The Options menu work in accordance with the [Manager Options Menu](/quandis/Configuration-Guide/Manager/Bulk-Operations#Options-Menu).
+The Options menu work in accordance with the [Manager Options Menu](/quandis/Configuration-Guide/wiki/Manager/Bulk-Operations#Options-Menu).
 
 # Custom Options Menu
 

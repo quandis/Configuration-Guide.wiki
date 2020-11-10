@@ -2,7 +2,7 @@
 
 # Overview
 
-Dynamically build custom reports catered to Managers with specific oversight requirements by selecting **Ad-Hoc Report** from the options menu found within the [Search Results](/quandis/Configuration-Guide/Template-Administrator/Reports#search-results).
+Dynamically build custom reports catered to Managers with specific oversight requirements by selecting **Ad-Hoc Report** from the options menu found within the [Search Results](/quandis/Configuration-Guide/wiki/Template-Administrator/Reports#search-results).
 
 1. Select a module for selecting the available `Report` configuration
 database components

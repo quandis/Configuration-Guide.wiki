@@ -6,13 +6,13 @@ The Import File module allows for easy creation and execution of imports using s
 
 # Home Page
 
-The `Import File` Home Page works in accordance with [Home Pages](/quandis/Configuration-Guide/Manager#home-pages).
+The `Import File` Home Page works in accordance with [Home Pages](/quandis/Configuration-Guide/wiki/Manager#home-pages).
 
 ## Upload a spreadsheet or text file
 
 Import data by dragging-and-dropping files.
 
-1. Select an ```Import File Template``` from the [Dashboard](/quandis/Configuration-Guide/Manager#dashboard)
+1. Select an ```Import File Template``` from the [Dashboard](/quandis/Configuration-Guide/wiki/Manager#dashboard)
 2. Drag-and-drop a file onto the ```Information Banner``` to import data
 
 ![ManagerImportFileHome.png](/quandis/.attachments/ManagerImportFileHome-52b74e4b-3d46-4cff-8ae8-7f2cc02e4fb0.png)
@@ -36,4 +36,4 @@ The Test Harness allows for importing XML and should only be used by advanced us
 
 # Summary Page
 
-The `Import File` Summary Page works in accordance with [Summary Pages](/quandis/Configuration-Guide/Manager#summary-pages).
+The `Import File` Summary Page works in accordance with [Summary Pages](/quandis/Configuration-Guide/wiki/Manager#summary-pages).

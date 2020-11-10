@@ -6,7 +6,7 @@ Worklists provide a dashboard view of all work to be completed.
 
 # Home Page
 
-The `Worklists` Home Page works in accordance with [Home Pages](/quandis/Configuration-Guide/Processor#home-pages).
+The `Worklists` Home Page works in accordance with [Home Pages](/quandis/Configuration-Guide/wiki/Processor#home-pages).
 
 ## Current
 
@@ -28,7 +28,7 @@ The `Current` panel renders aggregate values based on the filtered criteria and 
 
 ## Members
 
-`Members` operate in accordance with [Search Results](/quandis/Configuration-Guide/Processor#search-results).
+`Members` operate in accordance with [Search Results](/quandis/Configuration-Guide/wiki/Processor#search-results).
 
 |**Filter**|**Description**|
 |-|-|

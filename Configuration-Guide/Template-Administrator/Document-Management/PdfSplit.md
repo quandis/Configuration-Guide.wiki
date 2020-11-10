@@ -8,4 +8,4 @@ The `PdfSplit` plugin supports splitting an existing PDF Document into child doc
 
 There are no additional parameters required for `PdfSplit`.
 
-- [Batch Apply](/quandis/Configuration-Guide/Manager/Bulk-Operations#batch-apply)
+- [Batch Apply](/quandis/Configuration-Guide/wiki/Manager/Bulk-Operations#batch-apply)

@@ -28,31 +28,31 @@ For example, to add a `Contract Negotiation` process while creating it's parent 
 - `ParentObject`: `Process`
 - `Type`: `Referral`
 
-Use the [GUI Designer](/quandis/Configuration-Guide/Template-Administrator/Task-Management/GUI-Designer) to create `Questions` within the `Task` that bind to the parent fields.
+Use the [GUI Designer](/quandis/Configuration-Guide/wiki/Template-Administrator/Task-Management/GUI-Designer) to create `Questions` within the `Task` that bind to the parent fields.
 
 # Home Page
 
-The `Process` Home Page works in accordance with [Home Pages](/quandis/Configuration-Guide/Template-Administrator#home-pages).
+The `Process` Home Page works in accordance with [Home Pages](/quandis/Configuration-Guide/wiki/Template-Administrator#home-pages).
 
 # Summary Page
 
-The `Process` Summary Page works in accordance with [Summary Pages](/quandis/Configuration-Guide/Template-Administrator#summary-pages).
+The `Process` Summary Page works in accordance with [Summary Pages](/quandis/Configuration-Guide/wiki/Template-Administrator#summary-pages).
 
-- [Custom Types](/quandis/Configuration-Guide/Template-Administrator/Properties#custom-types)
-- [Custom Statuses](/quandis/Configuration-Guide/Template-Administrator/Properties#custom-statuses)
+- [Custom Types](/quandis/Configuration-Guide/wiki/Template-Administrator/Properties#custom-types)
+- [Custom Statuses](/quandis/Configuration-Guide/wiki/Template-Administrator/Properties#custom-statuses)
 
 | **Custom Option** | **Description** |
 | - | - |
 | Copy | Copy the `Process` template to a new template. |
-| Form Designer | Navigate to the Form Designer, that works in accordance with [GUI Designer](/quandis/Configuration-Guide/Template-Administrator/Task-Management/GUI-Designer), for the `Process` template. |
+| Form Designer | Navigate to the Form Designer, that works in accordance with [GUI Designer](/quandis/Configuration-Guide/wiki/Template-Administrator/Task-Management/GUI-Designer), for the `Process` template. |
 
 | **Configuration Panel** | **Description** |
 | - | - |
-| Workflow Matrix | `Workflow Matrix` must have an `Ouput` named `DecisionTemplate` in order to automatically create a `Workflow` based on a [Rules Engine](/quandis/Configuration-Guide/Rules-Administrator/Matrices). |
-| Ledger Matrix | `Ledger Matrix` must have an `Ouput` named `LedgerTemplate` in order to automatically create a `Ledger` based on a [Rules Engine](/quandis/Configuration-Guide/Rules-Administrator/Matrices). |
-| State Diagram | Works in accordance with [Task State Diagram](/quandis/Configuration-Guide/Template-Administrator/Task-Management#State-Diagram) and allows application tier enforcement of `Status` changes when a `Process` is saved. |
-| Custom Open Reasons | Works in accordance with [Custom Types](/quandis/Configuration-Guide/Template-Administrator/Properties#custom-types) and limits the `Open Reason` drop down list for a `Process`. |
-| Custom Close Reasons | Works in accordance with [Custom Types](/quandis/Configuration-Guide/Template-Administrator/Properties#custom-types) and limits the `Close Reason` drop down list for a `Process`. |
+| Workflow Matrix | `Workflow Matrix` must have an `Ouput` named `DecisionTemplate` in order to automatically create a `Workflow` based on a [Rules Engine](/quandis/Configuration-Guide/wiki/Rules-Administrator/Matrices). |
+| Ledger Matrix | `Ledger Matrix` must have an `Ouput` named `LedgerTemplate` in order to automatically create a `Ledger` based on a [Rules Engine](/quandis/Configuration-Guide/wiki/Rules-Administrator/Matrices). |
+| State Diagram | Works in accordance with [Task State Diagram](/quandis/Configuration-Guide/wiki/Template-Administrator/Task-Management#State-Diagram) and allows application tier enforcement of `Status` changes when a `Process` is saved. |
+| Custom Open Reasons | Works in accordance with [Custom Types](/quandis/Configuration-Guide/wiki/Template-Administrator/Properties#custom-types) and limits the `Open Reason` drop down list for a `Process`. |
+| Custom Close Reasons | Works in accordance with [Custom Types](/quandis/Configuration-Guide/wiki/Template-Administrator/Properties#custom-types) and limits the `Close Reason` drop down list for a `Process`. |
 
 # Plugins
 

@@ -6,10 +6,10 @@ The Security Administrator role is designed for users that manage user accounts 
 
 | Feature | Description |
 | - | - |
-| [Bulk Operations](/quandis/Configuration-Guide/Security-Administrator/Bulk-Operations) | Bulk operations are available by default for the Security Administrator role.  These operations appear in `Options` menus and `Custom Options` menus. |
-| [User Accounts](/quandis/Configuration-Guide/Security-Administrator/User-Accounts) | Manage User Accounts using `Roles` and `Permissions`. |
-| [Roles](/quandis/Configuration-Guide/Security-Administrator/Roles) | The Roles module allows for grouping permissions to apply to a `User Account`. |
-| [Group Access](/quandis/Configuration-Guide/Security-Administrator/Group-Access) | Manage access from `Roles`, `Organizations` and `User Accounts` to configured data. |
+| [Bulk Operations](/quandis/Configuration-Guide/wiki/Security-Administrator/Bulk-Operations) | Bulk operations are available by default for the Security Administrator role.  These operations appear in `Options` menus and `Custom Options` menus. |
+| [User Accounts](/quandis/Configuration-Guide/wiki/Security-Administrator/User-Accounts) | Manage User Accounts using `Roles` and `Permissions`. |
+| [Roles](/quandis/Configuration-Guide/wiki/Security-Administrator/Roles) | The Roles module allows for grouping permissions to apply to a `User Account`. |
+| [Group Access](/quandis/Configuration-Guide/wiki/Security-Administrator/Group-Access) | Manage access from `Roles`, `Organizations` and `User Accounts` to configured data. |
 
 # Main Menu
 
@@ -24,16 +24,16 @@ The Main Menu provides permission driven links to security managed [Home Pages](
 
 # Home Pages
 
-Home Pages work in accordance with [Manager Home Pages](/quandis/Configuration-Guide/Manager#home-pages).
+Home Pages work in accordance with [Manager Home Pages](/quandis/Configuration-Guide/wiki/Manager#home-pages).
 
 ## Search Results
 
 The `Search Results` panel will render all matching records by using the `Search` input on the [Main Menu](#main-menu).
 
-The Security Administrator role enables additional functionality to the [Manager Search Results](/quandis/Configuration-Guide/Manager#search-results):
+The Security Administrator role enables additional functionality to the [Manager Search Results](/quandis/Configuration-Guide/wiki/Manager#search-results):
 
-- [Custom Options](/quandis/Configuration-Guide/Security-Administrator/Bulk-Operations)
+- [Custom Options](/quandis/Configuration-Guide/wiki/Security-Administrator/Bulk-Operations)
 
 # Summary Pages
 
-Summary Pages work in accordance with [Manager Summary Pages](/quandis/Configuration-Guide/Manager#summary-pages).
+Summary Pages work in accordance with [Manager Summary Pages](/quandis/Configuration-Guide/wiki/Manager#summary-pages).

@@ -12,14 +12,14 @@ The Options Menu allows for bulk operations.
 | - | - |
 | Change Status | Change the ```Status``` of the selected records. |
 | Change Type | Change the ```Type``` of the selected records. |
-| Add Label | Add a ```Label``` to the selected records or [search results](/quandis/Configuration-Guide/Manager#search-results). |
-| Remove Label | Remove a ```Label``` from the selected records or [search results](/quandis/Configuration-Guide/Manager#search-results). |
-| [Batch Apply](#Batch-Apply) | Batch apply an operation to the selected records or [search results](/quandis/Configuration-Guide/Manager#search-results). |
+| Add Label | Add a ```Label``` to the selected records or [search results](/quandis/Configuration-Guide/wiki/Manager#search-results). |
+| Remove Label | Remove a ```Label``` from the selected records or [search results](/quandis/Configuration-Guide/wiki/Manager#search-results). |
+| [Batch Apply](#Batch-Apply) | Batch apply an operation to the selected records or [search results](/quandis/Configuration-Guide/wiki/Manager#search-results). |
 | Delete | Delete the selected records.  |
 
 ## Batch Apply
 
-Batch apply an operation to the selected records or [search results](/quandis/Configuration-Guide/Manager#search-results).
+Batch apply an operation to the selected records or [search results](/quandis/Configuration-Guide/wiki/Manager#search-results).
 
 > Parameters must be provided in the form of Name1=Value1&Name2=Value2... and can be substituted with values from the search results by encompassing the column name with { and } (e.g. ContactID={ContactID}).
 
@@ -46,7 +46,7 @@ The Bucket Custom Options Menu allows for bucket management.
 
 ## Documents
 
-The Manager role enables additional functionality to [Processor Document Management](/quandis/Configuration-Guide/Processor/Document-Management).
+The Manager role enables additional functionality to [Processor Document Management](/quandis/Configuration-Guide/wiki/Processor/Document-Management).
 
 | **Operation** | **Description** |
 | - | - |

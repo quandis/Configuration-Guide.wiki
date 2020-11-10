@@ -4,7 +4,7 @@
 
 The TextParsingEngine performs analytics leveraging Optical Character Recognition (OCR) against a document.
 
-- Requires an [OCR and Classification](/quandis/Configuration-Guide/Template-Administrator/Document-Management#OCR-and-Classification) plugin to be installed
+- Requires an [OCR and Classification](/quandis/Configuration-Guide/wiki/Template-Administrator/Document-Management#OCR-and-Classification) plugin to be installed
 
 # Extract Data
 

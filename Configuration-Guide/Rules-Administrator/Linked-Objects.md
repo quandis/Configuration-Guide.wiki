@@ -6,13 +6,13 @@ Link `Document` templates with `Contacts`, `Organizations`, `States` or other te
 
 # Home Page
 
-The `Linked Objects` Home Page works in accordance with [Home Pages](/quandis/Configuration-Guide/Rules-Administrator#home-pages).
+The `Linked Objects` Home Page works in accordance with [Home Pages](/quandis/Configuration-Guide/wiki/Rules-Administrator#home-pages).
 
 ## Dashboard
 
-The Dashboard works in accordance with the [Manager Dashboard](/quandis/Configuration-Guide/Manager#Dashboard).
+The Dashboard works in accordance with the [Manager Dashboard](/quandis/Configuration-Guide/wiki/Manager#Dashboard).
 
 ## Linked Objects
 
-Linked Objects work in accordance with [Search Results](/quandis/Configuration-Guide/Rules-Administrator#search-results) and allow for linking or unlinking `Document` templates with items selected from the [Dashboard](#dashboard).
+Linked Objects work in accordance with [Search Results](/quandis/Configuration-Guide/wiki/Rules-Administrator#search-results) and allow for linking or unlinking `Document` templates with items selected from the [Dashboard](#dashboard).
 

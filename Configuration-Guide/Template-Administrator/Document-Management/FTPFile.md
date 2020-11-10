@@ -4,7 +4,7 @@
 
 The `FTPFile` repository plugin allows for storing documents on a remotely accessible FTP, SFTP or FTPS server.
 
-- Use [Overrides](/quandis/Configuration-Guide/Configuration-Administrator/Overrides) to set credentials
+- Use [Overrides](/quandis/Configuration-Guide/wiki/Configuration-Administrator/Overrides) to set credentials
 
 | Property | Type | Description |
 | - | - | - |

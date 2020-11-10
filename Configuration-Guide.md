@@ -27,38 +27,38 @@ Baseline `Roles` are included in the `Security Package` and control functional p
 - Users may be a `Member` of multiple `Roles`
 - `Roles` can be customized using `Permissions`
 
-| Feature | [Processor](/quandis/Configuration-Guide/Processor) | [Manager](/quandis/Configuration-Guide/Manager) | [Template Administrator](/quandis/Configuration-Guide/Template-Administrator) | [Security Administrator](/quandis/Configuration-Guide/Security-Administrator) | [Rules Administrator](/quandis/Configuration-Guide/Rules-Administrator) | [Configuration Administrator](/quandis/Configuration-Guide/Configuration-Administrator) |
+| Feature | [Processor](/quandis/Configuration-Guide/wiki/Processor) | [Manager](/quandis/Configuration-Guide/wiki/Manager) | [Template Administrator](/quandis/Configuration-Guide/wiki/Template-Administrator) | [Security Administrator](/quandis/Configuration-Guide/wiki/Security-Administrator) | [Rules Administrator](/quandis/Configuration-Guide/wiki/Rules-Administrator) | [Configuration Administrator](/quandis/Configuration-Guide/wiki/Configuration-Administrator) |
 | - | - | - | - | - | - | - |
-| Accounting | [Yes](/quandis/Configuration-Guide/Processor#home-pages) | [Yes](/quandis/Configuration-Guide/Manager#home-pages) | [Yes](/quandis/Configuration-Guide/Template-Administrator/Accounting) | | | |
-| Buckets | [Yes](/quandis/Configuration-Guide/Processor#home-pages) | [Yes](/quandis/Configuration-Guide/Manager/Buckets) | [Yes](/quandis/Configuration-Guide/Template-Administrator/Buckets) | | | |
-| CRM | [Yes](/quandis/Configuration-Guide/Processor#home-pages) | [Yes](/quandis/Configuration-Guide/Manager/CRM) | [Yes](/quandis/Configuration-Guide/Template-Administrator/CRM) | | | [Yes](/quandis/Configuration-Guide/Configuration-Administrator/CRM-Configuration) |
-| Document Management | [Yes](/quandis/Configuration-Guide/Processor/Document-Management) | [Yes](/quandis/Configuration-Guide/Manager/Document-Management) | [Yes](/quandis/Configuration-Guide/Template-Administrator/Document-Management) | | | |
-| Import Files | | [Yes](/quandis/Configuration-Guide/Manager/Import-Files) | [Yes](/quandis/Configuration-Guide/Template-Administrator/Import-Files) | | | |
-| Labels | [Yes](/quandis/Configuration-Guide/Processor#home-pages) | [Yes](/quandis/Configuration-Guide/Manager#home-pages) | [Yes](/quandis/Configuration-Guide/Template-Administrator/Labels) | | | |
-| Messaging | [Yes](/quandis/Configuration-Guide/Processor/Messaging) | [Yes](/quandis/Configuration-Guide/Manager/Messaging) | [Yes](/quandis/Configuration-Guide/Template-Administrator/Messaging) | | | |
-| Process Management | [Yes](/quandis/Configuration-Guide/Processor#home-pages) | [Yes](/quandis/Configuration-Guide/Manager#home-pages) | [Yes](/quandis/Configuration-Guide/Template-Administrator/Process-Management) | | | |
-| Reports | [Yes](/quandis/Configuration-Guide/Processor#home-pages) | [Yes](/quandis/Configuration-Guide/Manager#home-pages) | [Yes](/quandis/Configuration-Guide/Template-Administrator/Reports) | | | |
-| Scoring | [Yes](/quandis/Configuration-Guide/Processor#home-pages) | [Yes](/quandis/Configuration-Guide/Manager/Scoring) | [Yes](/quandis/Configuration-Guide/Template-Administrator/Scoring) | | | |
-| Task Management | [Yes](/quandis/Configuration-Guide/Processor/Worklists#members) | [Yes](/quandis/Configuration-Guide/Manager#home-pages) | [Yes](/quandis/Configuration-Guide/Template-Administrator/Task-Management) | | | |
-| Workflow | | [Yes](/quandis/Configuration-Guide/Manager#home-pages) | [Yes](/quandis/Configuration-Guide/Template-Administrator/Workflow) | | | |
-| Worklists | [Yes](/quandis/Configuration-Guide/Processor/Worklists) | [Yes](/quandis/Configuration-Guide/Manager/Worklists) | [Yes](/quandis/Configuration-Guide/Template-Administrator/Worklists) | | | |
-| Bulk Operations | | [Yes](/quandis/Configuration-Guide/Manager/Bulk-Operations) | [Yes](/quandis/Configuration-Guide/Template-Administrator/Bulk-Operations) | [Yes](/quandis/Configuration-Guide/Security-Administrator/Bulk-Operations) | | |
-| Manage User Accounts | | | | [Yes](/quandis/Configuration-Guide/Security-Administrator/User-Accounts) | | |
-| Manage Security Roles | | | | [Yes](/quandis/Configuration-Guide/Security-Administrator/Roles) | | |
-| Manage Group Access | | | | [Yes](/quandis/Configuration-Guide/Security-Administrator#Group-Access) | | |
-| Restrict IP Addresses | | | | [Yes](/quandis/Configuration-Guide/Security-Administrator#IP-Addresses) | | |
-| Configure Rules Matrix | | | | | [Yes](/quandis/Configuration-Guide/Rules-Administrator/Matrices) | |
-| Manage Linked Objects | | | | | [Yes](/quandis/Configuration-Guide/Rules-Administrator/Linked-Objects) | |
-| Enforce Business Rules | | | | | [Yes](/quandis/Configuration-Guide/Rules-Administrator/Business-Rules) | |
-| Configuration Overrides | | | | | | [Yes](/quandis/Configuration-Guide/Configuration-Administrator/Overrides) |
-| Data Performance Tuning | | | | | | [Yes](/quandis/Configuration-Guide/Configuration-Administrator/Data-Tuning) |
-| Logging | | | | | | [Yes](/quandis/Configuration-Guide/Configuration-Administrator/Logging) |
-| Module Configuration | | | | | | [Yes](/quandis/Configuration-Guide/Configuration-Administrator/Module-Configuration) |
-| Plugins | | | | | | [Yes](/quandis/Configuration-Guide/Configuration-Administrator/Setup-Packages) |
-| Queuing | | [Yes](/quandis/Configuration-Guide/Manager/Bulk-Operations#batch-apply) | | | | [Yes](/quandis/Configuration-Guide/Configuration-Administrator/Queuing) |
-| Custom Routes | | | | | | [Yes](/quandis/Configuration-Guide/Configuration-Administrator/Custom-Routes) |
-| Custom Style Sheets | | | | | | [Yes](/quandis/Configuration-Guide/Configuration-Administrator/Style-Sheets) |
-| Main Menu Editor | | | | | | [Yes](/quandis/Configuration-Guide/Configuration-Administrator/Main-Menu) |
+| Accounting | [Yes](/quandis/Configuration-Guide/wiki/Processor#home-pages) | [Yes](/quandis/Configuration-Guide/wiki/Manager#home-pages) | [Yes](/quandis/Configuration-Guide/wiki/Template-Administrator/Accounting) | | | |
+| Buckets | [Yes](/quandis/Configuration-Guide/wiki/Processor#home-pages) | [Yes](/quandis/Configuration-Guide/wiki/Manager/Buckets) | [Yes](/quandis/Configuration-Guide/wiki/Template-Administrator/Buckets) | | | |
+| CRM | [Yes](/quandis/Configuration-Guide/wiki/Processor#home-pages) | [Yes](/quandis/Configuration-Guide/wiki/Manager/CRM) | [Yes](/quandis/Configuration-Guide/wiki/Template-Administrator/CRM) | | | [Yes](/quandis/Configuration-Guide/wiki/Configuration-Administrator/CRM-Configuration) |
+| Document Management | [Yes](/quandis/Configuration-Guide/wiki/Processor/Document-Management) | [Yes](/quandis/Configuration-Guide/wiki/Manager/Document-Management) | [Yes](/quandis/Configuration-Guide/wiki/Template-Administrator/Document-Management) | | | |
+| Import Files | | [Yes](/quandis/Configuration-Guide/wiki/Manager/Import-Files) | [Yes](/quandis/Configuration-Guide/wiki/Template-Administrator/Import-Files) | | | |
+| Labels | [Yes](/quandis/Configuration-Guide/wiki/Processor#home-pages) | [Yes](/quandis/Configuration-Guide/wiki/Manager#home-pages) | [Yes](/quandis/Configuration-Guide/wiki/Template-Administrator/Labels) | | | |
+| Messaging | [Yes](/quandis/Configuration-Guide/wiki/Processor/Messaging) | [Yes](/quandis/Configuration-Guide/wiki/Manager/Messaging) | [Yes](/quandis/Configuration-Guide/wiki/Template-Administrator/Messaging) | | | |
+| Process Management | [Yes](/quandis/Configuration-Guide/wiki/Processor#home-pages) | [Yes](/quandis/Configuration-Guide/wiki/Manager#home-pages) | [Yes](/quandis/Configuration-Guide/wiki/Template-Administrator/Process-Management) | | | |
+| Reports | [Yes](/quandis/Configuration-Guide/wiki/Processor#home-pages) | [Yes](/quandis/Configuration-Guide/wiki/Manager#home-pages) | [Yes](/quandis/Configuration-Guide/wiki/Template-Administrator/Reports) | | | |
+| Scoring | [Yes](/quandis/Configuration-Guide/wiki/Processor#home-pages) | [Yes](/quandis/Configuration-Guide/wiki/Manager/Scoring) | [Yes](/quandis/Configuration-Guide/wiki/Template-Administrator/Scoring) | | | |
+| Task Management | [Yes](/quandis/Configuration-Guide/wiki/Processor/Worklists#members) | [Yes](/quandis/Configuration-Guide/wiki/Manager#home-pages) | [Yes](/quandis/Configuration-Guide/wiki/Template-Administrator/Task-Management) | | | |
+| Workflow | | [Yes](/quandis/Configuration-Guide/wiki/Manager#home-pages) | [Yes](/quandis/Configuration-Guide/wiki/Template-Administrator/Workflow) | | | |
+| Worklists | [Yes](/quandis/Configuration-Guide/wiki/Processor/Worklists) | [Yes](/quandis/Configuration-Guide/wiki/Manager/Worklists) | [Yes](/quandis/Configuration-Guide/wiki/Template-Administrator/Worklists) | | | |
+| Bulk Operations | | [Yes](/quandis/Configuration-Guide/wiki/Manager/Bulk-Operations) | [Yes](/quandis/Configuration-Guide/wiki/Template-Administrator/Bulk-Operations) | [Yes](/quandis/Configuration-Guide/wiki/Security-Administrator/Bulk-Operations) | | |
+| Manage User Accounts | | | | [Yes](/quandis/Configuration-Guide/wiki/Security-Administrator/User-Accounts) | | |
+| Manage Security Roles | | | | [Yes](/quandis/Configuration-Guide/wiki/Security-Administrator/Roles) | | |
+| Manage Group Access | | | | [Yes](/quandis/Configuration-Guide/wiki/Security-Administrator#Group-Access) | | |
+| Restrict IP Addresses | | | | [Yes](/quandis/Configuration-Guide/wiki/Security-Administrator#IP-Addresses) | | |
+| Configure Rules Matrix | | | | | [Yes](/quandis/Configuration-Guide/wiki/Rules-Administrator/Matrices) | |
+| Manage Linked Objects | | | | | [Yes](/quandis/Configuration-Guide/wiki/Rules-Administrator/Linked-Objects) | |
+| Enforce Business Rules | | | | | [Yes](/quandis/Configuration-Guide/wiki/Rules-Administrator/Business-Rules) | |
+| Configuration Overrides | | | | | | [Yes](/quandis/Configuration-Guide/wiki/Configuration-Administrator/Overrides) |
+| Data Performance Tuning | | | | | | [Yes](/quandis/Configuration-Guide/wiki/Configuration-Administrator/Data-Tuning) |
+| Logging | | | | | | [Yes](/quandis/Configuration-Guide/wiki/Configuration-Administrator/Logging) |
+| Module Configuration | | | | | | [Yes](/quandis/Configuration-Guide/wiki/Configuration-Administrator/Module-Configuration) |
+| Plugins | | | | | | [Yes](/quandis/Configuration-Guide/wiki/Configuration-Administrator/Setup-Packages) |
+| Queuing | | [Yes](/quandis/Configuration-Guide/wiki/Manager/Bulk-Operations#batch-apply) | | | | [Yes](/quandis/Configuration-Guide/wiki/Configuration-Administrator/Queuing) |
+| Custom Routes | | | | | | [Yes](/quandis/Configuration-Guide/wiki/Configuration-Administrator/Custom-Routes) |
+| Custom Style Sheets | | | | | | [Yes](/quandis/Configuration-Guide/wiki/Configuration-Administrator/Style-Sheets) |
+| Main Menu Editor | | | | | | [Yes](/quandis/Configuration-Guide/wiki/Configuration-Administrator/Main-Menu) |
 
 # Definitions
 

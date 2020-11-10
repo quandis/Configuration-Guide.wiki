@@ -6,11 +6,11 @@ Messaging includes sending and receiving messages to email recipients with attac
 
 # Home Page
 
-The `Message` Home Page works in accordance with [Home Pages](/quandis/Configuration-Guide/Processor#home-pages).
+The `Message` Home Page works in accordance with [Home Pages](/quandis/Configuration-Guide/wiki/Processor#home-pages).
 
 ## Search Results
 
-```Messages``` operate in accordance with [search results](/quandis/Configuration-Guide/Processor#search-results).
+```Messages``` operate in accordance with [search results](/quandis/Configuration-Guide/wiki/Processor#search-results).
 
 1. The ```Custom Options``` menu also allows for toggling the message detail and marking selected ```Messages``` as either read or unread
 2. Clicking the ```Primary Link``` from the search results will render a popout panel for the ```Message```
@@ -36,4 +36,4 @@ Attach Documents
 
 # Summary Page
 
-The `Message` Summary Pages work in accordance with [Summary Pages](/quandis/Configuration-Guide/Processor#summary-pages).
+The `Message` Summary Pages work in accordance with [Summary Pages](/quandis/Configuration-Guide/wiki/Processor#summary-pages).

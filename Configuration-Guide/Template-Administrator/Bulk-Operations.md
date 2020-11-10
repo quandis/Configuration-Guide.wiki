@@ -6,7 +6,7 @@ Bulk operations are available by default for the Template Administrator role.  T
 
 # Options Menu
 
-The Options Menu works in accordance with the [Manager Options Menu](/quandis/Configuration-Guide/Manager/Bulk-Operations#options-menu).
+The Options Menu works in accordance with the [Manager Options Menu](/quandis/Configuration-Guide/wiki/Manager/Bulk-Operations#options-menu).
 
 | **Operation** | **Description** |
 | - | - |
@@ -28,7 +28,7 @@ The Custom Options Menu allows for `Module` specific `Methods`.
 
 | **Operation** | **Description** |
 | - | - |
-| [Choose Layout](/quandis/Configuration-Guide/Template-Administrator/Task-Management/Choose-Layout) | Choose a layout template for the selected `Task` templates.  The default layout renders with `Task` questions. |
+| [Choose Layout](/quandis/Configuration-Guide/wiki/Template-Administrator/Task-Management/Choose-Layout) | Choose a layout template for the selected `Task` templates.  The default layout renders with `Task` questions. |
 
 ## Worklist
 

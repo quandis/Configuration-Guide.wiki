@@ -4,7 +4,7 @@
 
 The `UNCFile` repository plugin allows for remotely stored documents via a UNC accessible server.
 
-- Use [Overrides](/quandis/Configuration-Guide/Configuration-Administrator/Overrides) to set credentials
+- Use [Overrides](/quandis/Configuration-Guide/wiki/Configuration-Administrator/Overrides) to set credentials
 
 | Property | Type | Description |
 | - | - | - |

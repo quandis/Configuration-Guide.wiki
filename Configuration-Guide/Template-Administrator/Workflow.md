@@ -89,15 +89,15 @@ Workflow Holds, also called Delays, enable users to place workflows on hold. Whe
 
 # Home Page
 
-The `Workflow` Home Page works in accordance with [Home Pages](/quandis/Configuration-Guide/Template-Administrator#home-pages).
+The `Workflow` Home Page works in accordance with [Home Pages](/quandis/Configuration-Guide/wiki/Template-Administrator#home-pages).
 
 # Summary Page
 
-The `Workflow` Summary Page works in accordance with [Summary Pages](/quandis/Configuration-Guide/Template-Administrator#summary-pages).
+The `Workflow` Summary Page works in accordance with [Summary Pages](/quandis/Configuration-Guide/wiki/Template-Administrator#summary-pages).
 
-- [Custom Types](/quandis/Configuration-Guide/Template-Administrator/Properties#custom-types)
-- [Custom Statuses](/quandis/Configuration-Guide/Template-Administrator/Properties#custom-statuses)
-- [Repeatability](/quandis/Configuration-Guide/Template-Administrator/Properties#repeatability)
+- [Custom Types](/quandis/Configuration-Guide/wiki/Template-Administrator/Properties#custom-types)
+- [Custom Statuses](/quandis/Configuration-Guide/wiki/Template-Administrator/Properties#custom-statuses)
+- [Repeatability](/quandis/Configuration-Guide/wiki/Template-Administrator/Properties#repeatability)
 
 | **Custom Option** | **Description** |
 | - | - |
@@ -111,7 +111,7 @@ The `Workflow` Summary Page works in accordance with [Summary Pages](/quandis/Co
 
 ## Workflow Steps
 
-`Workflow Steps` work in accordance with [Search Results](/quandis/Configuration-Guide/Template-Administrator#search-results).
+`Workflow Steps` work in accordance with [Search Results](/quandis/Configuration-Guide/wiki/Template-Administrator#search-results).
 
 - Drag-and-drop a `Step` to another `Step` to create a `Dependency`.
 - Click a `Dependency` to change the properties.
@@ -129,13 +129,13 @@ The `Workflow Steps` panel includes additional items in the `New` and `Custom` o
 
 | New Option | Description |
 | - | - |
-| Add a Task | Create a new `Task` from a [Task Template](/quandis/Configuration-Guide/Template-Administrator/Task-Management). |
-| Generate a Document | Create a new `Document` from a [Document Template](/quandis/Configuration-Guide/Template-Administrator/Document-Management). |
-| Send a Message | Create a new `Message` from a [Message Template](/quandis/Configuration-Guide/Template-Administrator/Messaging). |
-| Calculate a Score | Create a new `Score` from a [Score Template](/quandis/Configuration-Guide/Template-Administrator/Scoring). |
-| Create a Ledger | Create a new `Ledger` from a [Ledger Template](/quandis/Configuration-Guide/Template-Administrator/Accounting). |
-| Launch a Workflow | Create a new `Workflow` from a [Workflow Template](/quandis/Configuration-Guide/Template-Administrator/Workflow). |
-| Open a Process | Create a new `Process` from a [Process Template](/quandis/Configuration-Guide/Template-Administrator/Process-Management). |
+| Add a Task | Create a new `Task` from a [Task Template](/quandis/Configuration-Guide/wiki/Template-Administrator/Task-Management). |
+| Generate a Document | Create a new `Document` from a [Document Template](/quandis/Configuration-Guide/wiki/Template-Administrator/Document-Management). |
+| Send a Message | Create a new `Message` from a [Message Template](/quandis/Configuration-Guide/wiki/Template-Administrator/Messaging). |
+| Calculate a Score | Create a new `Score` from a [Score Template](/quandis/Configuration-Guide/wiki/Template-Administrator/Scoring). |
+| Create a Ledger | Create a new `Ledger` from a [Ledger Template](/quandis/Configuration-Guide/wiki/Template-Administrator/Accounting). |
+| Launch a Workflow | Create a new `Workflow` from a [Workflow Template](/quandis/Configuration-Guide/wiki/Template-Administrator/Workflow). |
+| Open a Process | Create a new `Process` from a [Process Template](/quandis/Configuration-Guide/wiki/Template-Administrator/Process-Management). |
 | Add an If/Then Statement | Create an if/then condition to use as a `Dependency` for other `Steps`. |
 | Add a Polling Step | Create a polling step, to use as a `Dependency`, that waits for a data condition before completing. |
 | Add an Advanced Step | Create a batch step and/or call a custom method. |

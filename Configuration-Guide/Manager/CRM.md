@@ -21,7 +21,7 @@ The core table of the `Contact` module tracks names and addresses of individuals
 
 # Home Page
 
-The `Contact` Home Page works in accordance with [Home Pages](/quandis/Configuration-Guide/Manager#home-pages).
+The `Contact` Home Page works in accordance with [Home Pages](/quandis/Configuration-Guide/wiki/Manager#home-pages).
 
 ## Organizations
 
@@ -29,27 +29,27 @@ The `Contact` Home Page works in accordance with [Home Pages](/quandis/Configura
 
 # Summary Page
 
-The `Contact` Summary Page works in accordance with [Summary Pages](/quandis/Configuration-Guide/Manager#summary-pages).
+The `Contact` Summary Page works in accordance with [Summary Pages](/quandis/Configuration-Guide/wiki/Manager#summary-pages).
 
 | **Activity Panel** | **Description** |
 | - | - |
-| Contact Methods | `Contact Methods` work in accordance with [Search Results](/quandis/Configuration-Guide/Manager#search-results) and allow for managing email addresses and phone numbers for a `Contact`. |
-| Licenses | `Licenses` work in accordance with [Search Results](/quandis/Configuration-Guide/Manager#search-results) and allow for managing professional licenses for a `Contact`. |
-| Child Contacts | `Child Contacts` work in accordance with [Search Results](/quandis/Configuration-Guide/Manager#search-results) and allow for managing `Contacts` related to a specific a `Contact`. |
+| Contact Methods | `Contact Methods` work in accordance with [Search Results](/quandis/Configuration-Guide/wiki/Manager#search-results) and allow for managing email addresses and phone numbers for a `Contact`. |
+| Licenses | `Licenses` work in accordance with [Search Results](/quandis/Configuration-Guide/wiki/Manager#search-results) and allow for managing professional licenses for a `Contact`. |
+| Child Contacts | `Child Contacts` work in accordance with [Search Results](/quandis/Configuration-Guide/wiki/Manager#search-results) and allow for managing `Contacts` related to a specific a `Contact`. |
 
 ## Organization
 
 | **Panel** | **Name** | **Description** |
 | - | - | - |
-| Activity | Contact Methods | `Contact Methods` work in accordance with [Search Results](/quandis/Configuration-Guide/Manager#search-results) and allow for managing email addresses and phone numbers for an `Organization`. |
-| Users | Users | `Users` work in accordance with [Search Results](/quandis/Configuration-Guide/Manager#search-results). |
-| Accounting | Ledgers | `Ledgers` work in accordance with [Search Results](/quandis/Configuration-Guide/Manager#search-results). |
-| Accounting | Payment Methods | `Payment Methods` work in accordance with [Search Results](/quandis/Configuration-Guide/Manager#search-results) and allow for a credit card charge or ACH transaction for an `Organization`. |
+| Activity | Contact Methods | `Contact Methods` work in accordance with [Search Results](/quandis/Configuration-Guide/wiki/Manager#search-results) and allow for managing email addresses and phone numbers for an `Organization`. |
+| Users | Users | `Users` work in accordance with [Search Results](/quandis/Configuration-Guide/wiki/Manager#search-results). |
+| Accounting | Ledgers | `Ledgers` work in accordance with [Search Results](/quandis/Configuration-Guide/wiki/Manager#search-results). |
+| Accounting | Payment Methods | `Payment Methods` work in accordance with [Search Results](/quandis/Configuration-Guide/wiki/Manager#search-results) and allow for a credit card charge or ACH transaction for an `Organization`. |
 | Configuration | Configuration | Configuration overrides by `Organization` for default application settings |
-| Configuration | Coverage | `Coverage` works in accordance with [Search Results](/quandis/Configuration-Guide/Manager#search-results).  Any `Contact` base module may be assigned multiple “regions”. This is useful when vendors perform work based in a particular state, county, city or even ZIP code. Because the `Contact` module can geocode, QBO provides the ability to find which vendors are eligible to be assigned. |
-| Configuration | Import Files | `Import Files` work in accordance with [Search Results](/quandis/Configuration-Guide/Manager#search-results). |
-| Configuration | Licenses | `Licenses` work in accordance with [Search Results](/quandis/Configuration-Guide/Manager#search-results) and allow for managing professional licenses for an `Organization`. |
-| Configuration | Worklists | `Worklists` work in accordance with [Search Results](/quandis/Configuration-Guide/Manager#search-results). |
+| Configuration | Coverage | `Coverage` works in accordance with [Search Results](/quandis/Configuration-Guide/wiki/Manager#search-results).  Any `Contact` base module may be assigned multiple “regions”. This is useful when vendors perform work based in a particular state, county, city or even ZIP code. Because the `Contact` module can geocode, QBO provides the ability to find which vendors are eligible to be assigned. |
+| Configuration | Import Files | `Import Files` work in accordance with [Search Results](/quandis/Configuration-Guide/wiki/Manager#search-results). |
+| Configuration | Licenses | `Licenses` work in accordance with [Search Results](/quandis/Configuration-Guide/wiki/Manager#search-results) and allow for managing professional licenses for an `Organization`. |
+| Configuration | Worklists | `Worklists` work in accordance with [Search Results](/quandis/Configuration-Guide/wiki/Manager#search-results). |
 
 # Plugins
 

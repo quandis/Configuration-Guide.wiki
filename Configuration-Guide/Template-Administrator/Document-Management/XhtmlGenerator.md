@@ -8,4 +8,4 @@ The `XhtmlGenerator` supports merging parameters with an XSLT transform to gener
 
 Upload an XSLT file to the `Transform` of the `Document` template.
 
-- Use with [Batch Apply](/quandis/Configuration-Guide/Manager/Bulk-Operations#batch-apply) to specify parameters
+- Use with [Batch Apply](/quandis/Configuration-Guide/wiki/Manager/Bulk-Operations#batch-apply) to specify parameters

@@ -2,17 +2,17 @@
 
 # Overview
 
-The Messaging module works in accordance with [Processor Messaging](/quandis/Configuration-Guide/Processor/Messaging).
+The Messaging module works in accordance with [Processor Messaging](/quandis/Configuration-Guide/wiki/Processor/Messaging).
 
 # Home Page
 
-The `Message` Home Page works in accordance with [Home Pages](/quandis/Configuration-Guide/Manager#home-pages).
+The `Message` Home Page works in accordance with [Home Pages](/quandis/Configuration-Guide/wiki/Manager#home-pages).
 
 ## Search Results
 
-The `Message` Search Results work in accordance with [Search Results](/quandis/Configuration-Guide/Manager#search-results).
+The `Message` Search Results work in accordance with [Search Results](/quandis/Configuration-Guide/wiki/Manager#search-results).
 
-> Note: Include an `AttachmentID` parameter, when sending an email using [Batch Apply](/quandis/Configuration-Guide/Manager/Bulk-Operations#batch-apply), to include the corresponding documents as email attachments.
+> Note: Include an `AttachmentID` parameter, when sending an email using [Batch Apply](/quandis/Configuration-Guide/wiki/Manager/Bulk-Operations#batch-apply), to include the corresponding documents as email attachments.
 
 ## Send Messages
 
@@ -35,6 +35,6 @@ Create a new ```Message Template``` by selecting HTML or Text from the ```New```
 
 1. Select a ```Message Template```
 2. Drag-and-drop a valid MS Excel file to the ```Information Banner``` near the top of the screen
-3. Click the ```Primary Link``` from the [Search Results](/quandis/Configuration-Guide/Manager#search-results) to render a popout panel and view the sent messages
+3. Click the ```Primary Link``` from the [Search Results](/quandis/Configuration-Guide/wiki/Manager#search-results) to render a popout panel and view the sent messages
 
 ![ManagerSendMessagesUploadBatch.png](/quandis/.attachments/ManagerSendMessagesUploadBatch-0ecbdf0b-04c1-48e7-a060-d7a9fb8ac306.png)

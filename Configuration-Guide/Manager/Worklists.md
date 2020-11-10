@@ -2,11 +2,11 @@
 
 # Overview
 
-The Manager role enables additional functionality to the [Processor Worklists](/quandis/Configuration-Guide/Processor/Worklists).
+The Manager role enables additional functionality to the [Processor Worklists](/quandis/Configuration-Guide/wiki/Processor/Worklists).
 
 # Home Page
 
-The `Worklists` Home Page works in accordance with [Home Pages](/quandis/Configuration-Guide/Manager#home-pages).
+The `Worklists` Home Page works in accordance with [Home Pages](/quandis/Configuration-Guide/wiki/Manager#home-pages).
 
 1. Dashboards for viewing `Worklist Members` by Age, Performance and Charts
 2. Create a `Worklist` of `Tasks` by dragging and dropping a file to the "Current" Dashboard
@@ -16,7 +16,7 @@ The `Worklists` Home Page works in accordance with [Home Pages](/quandis/Configu
 
 ## Current
 
-The `Current` panel works in accordance with [Processor Worklists](/quandis/Configuration-Guide/Processor/Worklists#current).
+The `Current` panel works in accordance with [Processor Worklists](/quandis/Configuration-Guide/wiki/Processor/Worklists#current).
 
 ### Upload a spreadsheet
 
@@ -60,6 +60,6 @@ The `Performance` panel breaks down 'inflows' and 'outflows' for worklists, team
 
 ## Members
 
-The `Members` panel works in accordance with [Search Results](/quandis/Configuration-Guide/Manager#search-results).
+The `Members` panel works in accordance with [Search Results](/quandis/Configuration-Guide/wiki/Manager#search-results).
 
-- [Custom Options](/quandis/Configuration-Guide/Manager/Bulk-Operations#worklists)
+- [Custom Options](/quandis/Configuration-Guide/wiki/Manager/Bulk-Operations#worklists)

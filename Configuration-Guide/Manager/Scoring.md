@@ -6,13 +6,13 @@ The Scoring module supports calculating **analytic models** to evaluate your dat
 
 # Home Page
 
-The `Score` Home Page works in accordance with [Home Pages](/quandis/Configuration-Guide/Manager#home-pages).
+The `Score` Home Page works in accordance with [Home Pages](/quandis/Configuration-Guide/wiki/Manager#home-pages).
 
 ## Search Results
 
-The `Score` Search Results work in accordance with [Search Results](/quandis/Configuration-Guide/Manager#search-results).
+The `Score` Search Results work in accordance with [Search Results](/quandis/Configuration-Guide/wiki/Manager#search-results).
 
-- [Custom Options](/quandis/Configuration-Guide/Manager/Bulk-Operations#scores)
+- [Custom Options](/quandis/Configuration-Guide/wiki/Manager/Bulk-Operations#scores)
 
 ## Calculate Scores
 
@@ -35,10 +35,10 @@ Create a new ```Score Template``` by selecting MS Excel from the ```New``` optio
 
 1. Select a ```Score Template```
 2. Drag-and-drop a valid MS Excel file to the ```Information Banner``` near the top of the screen
-3. Click the ```Primary Link``` from the [Search Results](/quandis/Configuration-Guide/Manager#search-results) to render a popout panel and view the calculated scores
+3. Click the ```Primary Link``` from the [Search Results](/quandis/Configuration-Guide/wiki/Manager#search-results) to render a popout panel and view the calculated scores
 
 ![ManagerCalculateScoresUploadBatch.png](/quandis/.attachments/ManagerCalculateScoresUploadBatch-0d9f1f95-50ff-4d0c-b04c-4d895b9c40f2.png)
 
 # Summary Page
 
-The `Score` Summary Page works in accordance with [Summary Pages](/quandis/Configuration-Guide/Manager#summary-pages).
+The `Score` Summary Page works in accordance with [Summary Pages](/quandis/Configuration-Guide/wiki/Manager#summary-pages).

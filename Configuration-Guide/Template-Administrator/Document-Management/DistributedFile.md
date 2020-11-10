@@ -4,7 +4,7 @@
 
 The `DistributedFile` repository plugin allows for writing documents to multiple repositories.
 
-- Use [Overrides](/quandis/Configuration-Guide/Configuration-Administrator/Overrides) to set credentials
+- Use [Overrides](/quandis/Configuration-Guide/wiki/Configuration-Administrator/Overrides) to set credentials
 
 | Property | Type | Description |
 | - | - | - |

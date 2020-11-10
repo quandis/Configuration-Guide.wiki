@@ -2,9 +2,9 @@
 
 # Overview
 
-Use [Mapped Values](/quandis/Configuration-Guide/Template-Administrator/Task-Management/GUI-Designer#mapped-value) and [XSLT Extensions](/quandis/Configuration-Guide/Template-Administrator/XSLT-Extensions) within any XSLT.  If the standard QBO layouts don't cover your use cases, you can create your own UI using XSLT.
+Use [Mapped Values](/quandis/Configuration-Guide/wiki/Template-Administrator/Task-Management/GUI-Designer#mapped-value) and [XSLT Extensions](/quandis/Configuration-Guide/wiki/Template-Administrator/XSLT-Extensions) within any XSLT.  If the standard QBO layouts don't cover your use cases, you can create your own UI using XSLT.
 
-From the Task Template [Summary Page](/quandis/Configuration-Guide/Template-Administrator/Task-Management#summary-page) page, click on the edit icon:
+From the Task Template [Summary Page](/quandis/Configuration-Guide/wiki/Template-Administrator/Task-Management#summary-page) page, click on the edit icon:
 
 ![TemplateTaskTemplateCodingWithXSLT.png](/quandis/.attachments/TemplateTaskTemplateCodingWithXSLT-5df4471b-815a-4e75-ba21-c4b19e40fe57.png)
 

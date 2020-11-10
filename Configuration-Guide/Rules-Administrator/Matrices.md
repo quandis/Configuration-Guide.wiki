@@ -5,25 +5,25 @@ The `Matrix` module provides is an inference-based rules engine which provides w
 
 # Home Page
 
-The `Matrix` Home Page works in accordance with [Home Pages](/quandis/Configuration-Guide/Rules-Administrator#home-pages).
+The `Matrix` Home Page works in accordance with [Home Pages](/quandis/Configuration-Guide/wiki/Rules-Administrator#home-pages).
 
 # Summary Page
 
-The `Matrix` Summary Pages work in accordance with [Summary Pages](/quandis/Configuration-Guide/Rules-Administrator#summary-pages).
+The `Matrix` Summary Pages work in accordance with [Summary Pages](/quandis/Configuration-Guide/wiki/Rules-Administrator#summary-pages).
 
 | Custom Option | Description |
 | - | - |
 | Copy | Copy the `Matrix` template to a new template. |
 | What-if Analysis | Test a `Matrix` lookup be entering inputs.  |
-| Create a Score | Create a [Score Template](/quandis/Configuration-Guide/Template-Administrator/Scoring), that uses the [MatrixEngine](/quandis/Configuration-Guide/Template-Administrator/Scoring/MatrixEngine), with the same name as the `Matrix` and `Items` for each of the `Outputs`. |
+| Create a Score | Create a [Score Template](/quandis/Configuration-Guide/wiki/Template-Administrator/Scoring), that uses the [MatrixEngine](/quandis/Configuration-Guide/wiki/Template-Administrator/Scoring/MatrixEngine), with the same name as the `Matrix` and `Items` for each of the `Outputs`. |
 
 | Configuration Panel | Description |
 | - | - |
-| [Matrix View](#Matrix-View) | The `Matrix View` panel works in accordance with [Search Results](/quandis/Configuration-Guide/Rules-Administrator#search-results) and allows for configuring the rules of the `Matrix`. |
+| [Matrix View](#Matrix-View) | The `Matrix View` panel works in accordance with [Search Results](/quandis/Configuration-Guide/wiki/Rules-Administrator#search-results) and allows for configuring the rules of the `Matrix`. |
 
 ## Matrix View
 
-The `Matrix View` panel works in accordance with [Search Results](/quandis/Configuration-Guide/Rules-Administrator#search-results) and allows for configuring the rules of the `Matrix`.
+The `Matrix View` panel works in accordance with [Search Results](/quandis/Configuration-Guide/wiki/Rules-Administrator#search-results) and allows for configuring the rules of the `Matrix`.
 
 | Custom Option | Description |
 | - | - |

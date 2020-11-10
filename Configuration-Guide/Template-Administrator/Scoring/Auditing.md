@@ -2,7 +2,7 @@
 
 # Overview
 
-Auditing is a subset of `Scoring`, typically performed manually by a user. The most common use case is to score the quality of work performed by a user after [completing a Task](/quandis/Configuration-Guide/Processor/Worklists#members).
+Auditing is a subset of `Scoring`, typically performed manually by a user. The most common use case is to score the quality of work performed by a user after [completing a Task](/quandis/Configuration-Guide/wiki/Processor/Worklists#members).
 
 For example:
 
@@ -12,16 +12,16 @@ For example:
 
 The steps required to set up an audit include:
 
-- Create a [Task Template](/quandis/Configuration-Guide/Template-Administrator/Task-Management) for users to complete (e.g. Foreclosure Referral)
-  - This will automatically create a [Worklist Template](/quandis/Configuration-Guide/Template-Administrator/Worklists) matching the name of the `Task` template (e.g. Foreclosure Referral)
-- From the [Worklists Home Page](/quandis/Configuration-Guide/Template-Administrator/Worklists#home-page), search for and select the worklist to be audited
-- From the [Worklist Summary Page](/quandis/Configuration-Guide/Template-Administrator/Worklists#summary-page):
+- Create a [Task Template](/quandis/Configuration-Guide/wiki/Template-Administrator/Task-Management) for users to complete (e.g. Foreclosure Referral)
+  - This will automatically create a [Worklist Template](/quandis/Configuration-Guide/wiki/Template-Administrator/Worklists) matching the name of the `Task` template (e.g. Foreclosure Referral)
+- From the [Worklists Home Page](/quandis/Configuration-Guide/wiki/Template-Administrator/Worklists#home-page), search for and select the worklist to be audited
+- From the [Worklist Summary Page](/quandis/Configuration-Guide/wiki/Template-Administrator/Worklists#summary-page):
   - Select the Audit panel
   - Leave the Matrix dropdown set to 'Create a Matrix'
   - Click the Save button
-  - This will create a new [Matrix](/quandis/Configuration-Guide/Rules-Administrator/Matrices), with some pre-populated `Dimensions` (see below)
-- Create a [Score Template](/quandis/Configuration-Guide/Template-Administrator/Scoring), with the same name as the `Worklist` template, that contains the data points to be collected during the audit
-- From the [Current Worklists Dashboard](/quandis/Configuration-Guide/Manager/Worklists#Current):
+  - This will create a new [Matrix](/quandis/Configuration-Guide/wiki/Rules-Administrator/Matrices), with some pre-populated `Dimensions` (see below)
+- Create a [Score Template](/quandis/Configuration-Guide/wiki/Template-Administrator/Scoring), with the same name as the `Worklist` template, that contains the data points to be collected during the audit
+- From the [Current Worklists Dashboard](/quandis/Configuration-Guide/wiki/Manager/Worklists#Current):
   - Choose **By Worklist** from the `Custom Options Menu`
   - Select the templates to be audited
   - Choose **Audit** from the `Custom Options Menu`
@@ -30,14 +30,14 @@ The steps required to set up an audit include:
 
 Based on the setup above, we have:
 
-- [Task Template](/quandis/Configuration-Guide/Template-Administrator/Task-Management)
+- [Task Template](/quandis/Configuration-Guide/wiki/Template-Administrator/Task-Management)
   - Foreclosure Referral
-- [Worklist Template](/quandis/Configuration-Guide/Template-Administrator/Worklists)
+- [Worklist Template](/quandis/Configuration-Guide/wiki/Template-Administrator/Worklists)
   - Foreclosure Referral
   - Audit: Foreclosure Referral
-- [Matrix](/quandis/Configuration-Guide/Rules-Administrator/Matrices)
+- [Matrix](/quandis/Configuration-Guide/wiki/Rules-Administrator/Matrices)
   - Audit: Foreclosure Referral
-- [Score Template](/quandis/Configuration-Guide/Template-Administrator/Scoring)
+- [Score Template](/quandis/Configuration-Guide/wiki/Template-Administrator/Scoring)
   - Audit: Foreclosure Referral
 
 # Worklists
